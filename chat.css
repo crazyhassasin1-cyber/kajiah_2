@@ -1,0 +1,33 @@
+.chat-page{display:grid;grid-template-columns:300px 1fr 300px;gap:18px;padding:24px 5%;background:#f7f8f1;min-height:calc(100vh - 82px)}
+.chat-sidebar,.chat-main,.deal-panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.chat-sidebar h2{font:800 22px Manrope;margin:0 0 16px}
+.chat-sidebar input,.deal-panel input{width:100%;padding:12px;border:1px solid var(--line);border-radius:9px;margin-bottom:14px;font:14px "DM Sans"}
+.person{width:100%;display:flex;gap:12px;align-items:center;text-align:left;border:0;background:transparent;padding:13px 10px;border-radius:12px;cursor:pointer}
+.person:hover,.person.active{background:#eef5e7}
+.avatar{width:46px;height:46px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font:800 18px Manrope;flex-shrink:0}
+.person strong{display:block;font-size:14px}
+.person small{color:var(--muted);display:block;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:190px}
+.safety-box{background:#fff8e9;border:1px solid #f0e1bf;border-radius:12px;padding:15px;margin-top:20px;font-size:12px;line-height:1.7;color:#655d4e}
+.chat-main{display:flex;flex-direction:column;padding:0;overflow:hidden;min-height:650px}
+.chat-header{display:flex;gap:13px;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line)}
+.chat-header h2{font:800 19px Manrope;margin:0}
+.chat-header p{margin:4px 0 0;color:var(--muted);font-size:12px}
+.online-dot{display:inline-block;width:8px;height:8px;background:#4c9a4c;border-radius:50%}
+.product-bar{background:#f1f6e9;color:var(--green);padding:11px 20px;font-size:13px}
+.messages{flex:1;overflow-y:auto;padding:22px;background:#fbfcfa}
+.message{max-width:75%;padding:12px 15px;border-radius:16px;margin-bottom:12px;font-size:14px;line-height:1.6;clear:both}
+.message.received{background:#eef2ea;border-bottom-left-radius:4px}
+.message.sent{background:var(--green);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.message small{display:block;font-size:10px;opacity:.65;margin-top:6px;text-align:right}
+.typing{color:var(--muted);font-size:12px;font-style:italic}
+.quick-actions{display:flex;gap:8px;flex-wrap:wrap;padding:12px 16px;border-top:1px solid var(--line)}
+.quick-actions button{border:1px solid #cfdcc9;background:#fff;color:var(--green);border-radius:999px;padding:8px 12px;font-size:12px;font-weight:700;cursor:pointer}
+.chat-form{display:flex;gap:10px;padding:16px;border-top:1px solid var(--line)}
+.chat-form input{flex:1;padding:13px;border:1px solid var(--line);border-radius:10px;font:14px "DM Sans";min-width:0}
+.deal-panel h3{font:800 20px Manrope;margin:0 0 18px}
+.deal-panel label{display:block;font-size:12px;font-weight:700;color:#526158;margin-bottom:7px}
+.deal-summary{background:#f1f6e9;border-radius:12px;padding:16px;margin:6px 0 16px}
+.deal-summary div{display:flex;justify-content:space-between;font-size:13px;margin:9px 0}
+.demo-note{font-size:11px;color:var(--muted);line-height:1.6}
+@media(max-width:1000px){.chat-page{grid-template-columns:260px 1fr}.deal-panel{grid-column:1/-1}}
+@media(max-width:700px){.chat-page{grid-template-columns:1fr;padding:14px}.chat-sidebar{order:2}.chat-main{min-height:600px}.message{max-width:88%}}
