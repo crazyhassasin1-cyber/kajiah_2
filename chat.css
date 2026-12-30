@@ -1,43 +1,43 @@
+/* ===== FARMER INBOX LAYOUT ===== */
 .chat-page{display:grid;grid-template-columns:300px 1fr 300px;gap:18px;padding:24px 5%;background:#f7f8f1;min-height:calc(100vh - 82px)}
 .chat-sidebar,.chat-main,.deal-panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
 .chat-sidebar h2{font:800 22px Manrope;margin:0 0 16px}
 .chat-sidebar input,.deal-panel input{width:100%;padding:12px;border:1px solid var(--line);border-radius:9px;margin-bottom:14px;font:14px "DM Sans"}
-.person{width:100%;display:flex;gap:12px;align-items:center;text-align:left;border:0;background:transparent;padding:13px 10px;border-radius:12px;cursor:pointer}
-.person:hover,.person.active{background:#eef5e7}
+.person{width:100%;display:flex;gap:12px;align-items:center;text-align:left;border:1px solid #e6eae2;background:#fff;padding:12px;border-radius:12px;cursor:pointer;margin-bottom:10px}
+.person:hover,.person.active{background:#f1f6e9;border-color:#236849}
 .avatar{width:46px;height:46px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font:800 18px Manrope;flex-shrink:0}
+.avatar.small{width:36px;height:36px;font-size:14px}
 .person strong{display:block;font-size:14px}
 .person small{color:var(--muted);display:block;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:190px}
 .safety-box{background:#fff8e9;border:1px solid #f0e1bf;border-radius:12px;padding:15px;margin-top:20px;font-size:12px;line-height:1.7;color:#655d4e}
 .chat-main{display:flex;flex-direction:column;padding:0;overflow:hidden;min-height:650px}
-.chat-header{display:flex;gap:13px;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line)}
 .chat-header h2{font:800 19px Manrope;margin:0}
 .chat-header p{margin:4px 0 0;color:var(--muted);font-size:12px}
-.online-dot{display:inline-block;width:8px;height:8px;background:#4c9a4c;border-radius:50%}
 .product-bar{background:#f1f6e9;color:var(--green);padding:11px 20px;font-size:13px}
 .messages{flex:1;overflow-y:auto;padding:22px;background:#fbfcfa}
-.message{max-width:75%;padding:12px 15px;border-radius:16px;margin-bottom:12px;font-size:14px;line-height:1.6;clear:both}
-.message.received{background:#eef2ea;border-bottom-left-radius:4px}
-.message.sent{background:var(--green);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
-.message small{display:block;font-size:10px;opacity:.65;margin-top:6px;text-align:right}
+.message.received,.message.farmer{background:#eef2ea;color:#1c2c23;border-bottom-left-radius:4px}
+.message.sent,.message.buyer{background:var(--green);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
 .typing{color:var(--muted);font-size:12px;font-style:italic}
 .quick-actions{display:flex;gap:8px;flex-wrap:wrap;padding:12px 16px;border-top:1px solid var(--line)}
 .quick-actions button{border:1px solid #cfdcc9;background:#fff;color:var(--green);border-radius:999px;padding:8px 12px;font-size:12px;font-weight:700;cursor:pointer}
-.chat-form{display:flex;gap:10px;padding:16px;border-top:1px solid var(--line)}
-.chat-form input{flex:1;padding:13px;border:1px solid var(--line);border-radius:10px;font:14px "DM Sans";min-width:0}
 .deal-panel h3{font:800 20px Manrope;margin:0 0 18px}
 .deal-panel label{display:block;font-size:12px;font-weight:700;color:#526158;margin-bottom:7px}
 .deal-summary{background:#f1f6e9;border-radius:12px;padding:16px;margin:6px 0 16px}
 .deal-summary div{display:flex;justify-content:space-between;font-size:13px;margin:9px 0}
 .demo-note{font-size:11px;color:var(--muted);line-height:1.6}
-@media(max-width:1000px){.chat-page{grid-template-columns:260px 1fr}.deal-panel{grid-column:1/-1}}
-@media(max-width:700px){.chat-page{grid-template-columns:1fr;padding:14px}.chat-sidebar{order:2}.chat-main{min-height:600px}.message{max-width:88%}}
-.person{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:#fff;border:1px solid #e6eae2;border-radius:12px;padding:12px;margin-bottom:10px;cursor:pointer}
-.person.active{border-color:#236849;background:#f1f6e9}
-.person small{display:block;color:#6c796f;margin-top:3px}
-.avatar.small{width:36px;height:36px;font-size:14px}
-.message{max-width:75%;padding:12px 14px;border-radius:14px;margin:10px 0;line-height:1.5;font-size:14px}
-.message.buyer{background:#174c37;color:#fff;margin-left:auto}
-.message.farmer{background:#eef3ea;color:#1c2c23}
+
+@media(max-width:1000px){
+  .chat-page{grid-template-columns:260px 1fr}
+  .deal-panel{grid-column:1/-1}
+}
+
+@media(max-width:700px){
+  .chat-page{grid-template-columns:1fr;padding:14px}
+  .chat-sidebar{order:2}
+  .chat-main{min-height:600px}
+}
+
+/* ===== OFFER CARD INSIDE CHAT ===== */
 .offer-card{background:#fff8e9;border:1px solid #f0e1bf;border-radius:14px;padding:16px;margin:14px 0;max-width:85%}
 .offer-card p{margin:6px 0}
 .offer-card small{color:#6c796f}
@@ -47,10 +47,12 @@
 .counter-offer{background:#d9edb5;color:#174c37}
 .decline-offer{background:#f3d7d7;color:#7a1f1f}
 .counter-box{display:flex;gap:8px;margin-top:12px}
-.counter-box input{flex:1;padding:11px;border:1px solid #dfe6da;border-radius:8px}
+.counter-box input{flex:1;min-width:0;padding:11px;border:1px solid #dfe6da;border-radius:8px}
 .send-counter{background:#174c37;color:#fff}
 .pay-now-btn.disabled{opacity:.55}
-.chat-page{padding:45px 5%;background:#f7f8f1;min-height:85vh}
+
+/* ===== BUYER CHAT PAGE: chat.html ===== */
+.chat-page:has(.chat-card){display:block;padding:45px 5%;background:#f7f8f1;min-height:85vh}
 .chat-card{max-width:760px;margin:auto;background:#fff;border:1px solid #e6eae2;border-radius:18px;overflow:hidden;box-shadow:0 18px 50px #183b2812}
 .chat-header{display:flex;align-items:center;gap:12px;padding:16px;border-bottom:1px solid #e6eae2}
 .chat-back{font-size:22px;color:#174c37;font-weight:800}
@@ -61,22 +63,23 @@
 .online-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#35b558}
 .pay-now-btn{white-space:nowrap}
 .chat-product-card{display:flex;align-items:center;gap:13px;background:#f5f7f1;border-bottom:1px solid #e6eae2;padding:14px 16px}
-.chat-product-icon{width:48px;height:48px;border-radius:13px;background:#fff;display:grid;place-items:center;font-size:27px}
-.chat-product-card div:nth-child(2){flex:1}
+.chat-product-icon{width:48px;height:48px;border-radius:13px;background:#fff;display:grid;place-items:center;font-size:27px;flex-shrink:0}
+.chat-product-card div:nth-child(2){flex:1;min-width:0}
 .chat-product-card strong{display:block;color:#174c37}
 .chat-product-card small{color:#6c796f}
 .escrow-badge{background:#d9edb5;color:#174c37;border-radius:20px;padding:7px 10px;font-size:11px;font-weight:800;white-space:nowrap}
 .chat-safety{background:#fff8e9;color:#655d4e;border-bottom:1px solid #f0e1bf;padding:12px 16px;font-size:12px;line-height:1.6;font-weight:700}
 .quick-replies{display:flex;gap:8px;overflow-x:auto;padding:13px 16px;border-bottom:1px solid #e6eae2}
-.quick-replies button{white-space:nowrap;border:1px solid #cfe3bd;background:#f1f6e9;color:#174c37;border-radius:20px;padding:9px 12px;font-weight:700;cursor:pointer}
+.quick-replies button{white-space:nowrap;border:1px solid #cfe3bd;background:#f1f6e9;color:#174c37;border-radius:20px;padding:9px 12px;font-weight:700;cursor:pointer;font-family:"DM Sans",sans-serif}
 .offer-box{margin:16px;background:#f7f8f1;border:1px solid #e6eae2;border-radius:14px;padding:16px}
 .offer-box>strong{color:#174c37}
 .offer-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:13px}
 .offer-box label{display:grid;gap:7px;font-size:12px;font-weight:800;color:#526158}
-.offer-box input{padding:12px;border:1px solid #dfe6da;border-radius:9px;font:14px "DM Sans",sans-serif}
+.offer-box input{width:100%;padding:12px;border:1px solid #dfe6da;border-radius:9px;font:14px "DM Sans",sans-serif}
+.offer-box .btn-outline{background:#fff;border:1.5px solid #b9c9bd;padding:13px}
 #offerTotal{font:800 18px Manrope,sans-serif;color:#174c37}
 .chat-messages{height:340px;overflow-y:auto;padding:18px 16px;display:flex;flex-direction:column;gap:12px;background:#fbfcf8}
-.message{max-width:78%;padding:12px 14px;border-radius:16px;font-size:14px;line-height:1.6}
+.message{max-width:78%;padding:12px 14px;border-radius:16px;font-size:14px;line-height:1.6;overflow-wrap:break-word}
 .message p{margin:0}
 .message small{display:block;margin-top:6px;font-size:10px;opacity:.75}
 .farmer-message{background:#eef2ea;color:#1c2c23;align-self:flex-start;border-bottom-left-radius:4px}
@@ -84,12 +87,111 @@
 .warning-message{background:#fff0f0;color:#8a1f1f;border:1px solid #f3c2c2;align-self:center;max-width:92%}
 .chat-form{display:flex;gap:9px;padding:14px;border-top:1px solid #e6eae2;background:#fff}
 .chat-form input{flex:1;min-width:0;padding:13px;border:1px solid #dfe6da;border-radius:10px;font:14px "DM Sans",sans-serif}
-.chat-icon-btn{border:1px solid #dfe6da;background:#f7f8f1;border-radius:10px;padding:0 13px;cursor:pointer;font-size:18px}
+.chat-icon-btn{border:1px solid #dfe6da;background:#f7f8f1;border-radius:10px;padding:0 13px;cursor:pointer;font-size:18px;flex-shrink:0}
+
+/* ===== CHAT PHONE FIT ===== */
 @media(max-width:650px){
-  .chat-page{padding:20px 3%}
-  .chat-header{flex-wrap:wrap}
-  .pay-now-btn{width:100%;margin-left:0}
-  .offer-grid{grid-template-columns:1fr}
+  body{overflow-x:hidden;background:#f7f8f1}
+
+  .topbar{
+    display:flex !important;
+    min-height:64px;
+    padding:12px 16px !important;
+  }
+
+  .topbar nav{display:none !important}
+
+  .chat-page:has(.chat-card){
+    display:block !important;
+    padding:12px !important;
+    min-height:auto;
+    background:#f7f8f1 !important;
+  }
+
+  .chat-card{
+    width:100% !important;
+    max-width:100% !important;
+    border:1px solid #e6eae2 !important;
+    border-radius:18px !important;
+    box-shadow:0 12px 35px #183b2812 !important;
+  }
+
+  .chat-header{
+    display:grid;
+    grid-template-columns:auto auto 1fr;
+    gap:10px;
+    padding:14px;
+  }
+
+  .farmer-avatar{width:42px;height:42px;font-size:17px}
+
+  .chat-farmer-info strong{
+    font-size:15px;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+
+  .chat-farmer-info small{font-size:11px}
+
+  .pay-now-btn{
+    grid-column:1/-1;
+    width:100%;
+    margin-left:0;
+    padding:13px;
+  }
+
+  .chat-product-card{padding:12px 14px;gap:10px}
+  .chat-product-icon{width:42px;height:42px;font-size:23px}
+
+  .chat-product-card strong,
+  .chat-product-card small{
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+
+  .escrow-badge{padding:6px 8px;font-size:10px}
+  .chat-safety{padding:11px 14px;font-size:11px}
+
+  .quick-replies{
+    flex-wrap:wrap;
+    overflow-x:visible;
+    padding:11px 14px;
+  }
+
+  .quick-replies button{
+    flex:1 1 42%;
+    white-space:normal;
+    line-height:1.3;
+  }
+
+  .offer-box{margin:14px;padding:14px}
+  .offer-grid{grid-template-columns:1fr;gap:11px}
+  .offer-box input{font-size:16px}
+
+  .chat-messages{
+    height:auto !important;
+    min-height:220px !important;
+    max-height:none;
+    padding:16px 14px;
+  }
+
   .message{max-width:88%}
-  .chat-form .btn{padding-inline:14px}
+  .offer-card{max-width:100%}
+
+  .counter-box{flex-direction:column}
+  .counter-box input{width:100%;font-size:16px}
+
+  .chat-form{
+    position:sticky;
+    bottom:0;
+    gap:7px;
+    padding:11px;
+    border-radius:0 0 18px 18px;
+  }
+
+  .chat-form input{padding:12px 10px;font-size:16px}
+  .chat-icon-btn{padding:0 10px;font-size:16px}
+  .chat-form .btn{padding:12px 14px;flex-shrink:0}
 }
