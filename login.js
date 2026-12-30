@@ -1,23 +1,31 @@
 const $ = (id) => document.getElementById(id);
 
-let authMode = "login";
-let selectedRole = "buyer";
+let mode = new URLSearchParams(window.location.search).get("mode") || "login";
+let role = "buyer";
 
 function showToast(message) {
   const toast = $("toast");
   toast.textContent = message;
   toast.classList.add("show");
-  setTimeout(() => toast.classList.remove("show"), 3200);
+  setTimeout(() => toast.classList.remove("show"), 3000);
 }
 
 function updateAuthUI() {
-  const isSignup = authMode === "signup";
-  const roleName = selectedRole === "farmer" ? "Farmer" : "Buyer";
+  const isSignup = mode === "signup";
+  const roleName = role === "farmer" ? "Farmer" : "Buyer";
 
-  $("authTitle").textContent = isSignup ? "Create account" : "Login";
+  document.querySelectorAll(".auth-tab").forEach((tab) => {
+    tab.classList.toggle("active", tab.dataset.mode === mode);
+  });
+
+  document.querySelectorAll(".role-tab").forEach((tab) => {
+    tab.classList.toggle("active", tab.dataset.role === role);
+  });
+
+  $("authTitle").textContent = isSignup ? "Sign up" : "Login";
   $("authSubtitle").textContent = isSignup
-    ? `Sign up as ${roleName.toLowerCase()} to start trading on KAJIAH.`
-    : `Login as ${roleName.toLowerCase()} to continue.`;
+    ? `Create ${roleName.toLowerCase()} account for KAJIAH.`
+    : `Login as ${roleName.toLowerCase()}.`;
 
   $("nameField").hidden = !isSignup;
   $("phoneField").hidden = !isSignup;
@@ -30,7 +38,7 @@ function updateAuthUI() {
   $("authConfirmPassword").required = isSignup;
 
   $("authButton").textContent = isSignup
-    ? `Sign up as ${roleName}`
+    ? `Create ${roleName} account`
     : `Login as ${roleName}`;
 
   $("authSwitchText").innerHTML = isSignup
@@ -38,29 +46,21 @@ function updateAuthUI() {
     : `New member? <button type="button" id="switchAuthBtn">Create account</button>`;
 
   $("switchAuthBtn").addEventListener("click", () => {
-    setAuthMode(isSignup ? "login" : "signup");
+    mode = isSignup ? "login" : "signup";
+    updateAuthUI();
   });
-}
-
-function setAuthMode(mode) {
-  authMode = mode;
-  document.querySelectorAll(".auth-tab").forEach((tab) => {
-    tab.classList.toggle("active", tab.dataset.mode === mode);
-  });
-  updateAuthUI();
 }
 
 document.querySelectorAll(".auth-tab").forEach((tab) => {
-  tab.addEventListener("click", () => setAuthMode(tab.dataset.mode));
+  tab.addEventListener("click", () => {
+    mode = tab.dataset.mode;
+    updateAuthUI();
+  });
 });
 
 document.querySelectorAll(".role-tab").forEach((tab) => {
   tab.addEventListener("click", () => {
-    document.querySelectorAll(".role-tab").forEach((item) => {
-      item.classList.remove("active");
-    });
-    tab.classList.add("active");
-    selectedRole = tab.dataset.role;
+    role = tab.dataset.role;
     updateAuthUI();
   });
 });
@@ -68,62 +68,32 @@ document.querySelectorAll(".role-tab").forEach((tab) => {
 $("authForm").addEventListener("submit", (event) => {
   event.preventDefault();
 
-  const email = $("authEmail").value.trim().toLowerCase();
+  const email = $("authEmail").value.trim();
   const password = $("authPassword").value;
-  const users = JSON.parse(localStorage.getItem("kajiahUsers") || "[]");
 
-  if (authMode === "signup") {
-    if (password !== $("authConfirmPassword").value) {
-      showToast("Passwords no match.");
-      return;
-    }
-
-    const exists = users.some((user) =>
-      user.email === email && user.role === selectedRole
-    );
-
-    if (exists) {
-      showToast("Account don already exist. Login instead.");
-      setAuthMode("login");
-      return;
-    }
-
-    const newUser = {
-      name: $("authName").value.trim(),
-      phone: $("authPhone").value.trim(),
-      location: $("authLocation").value.trim(),
-      email,
-      password,
-      role: selectedRole,
-      createdAt: new Date().toISOString()
-    };
-
-    users.push(newUser);
-    localStorage.setItem("kajiahUsers", JSON.stringify(users));
-    localStorage.setItem("kajiahUser", JSON.stringify(newUser));
-
-    showToast(`Welcome to KAJIAH, ${newUser.name}.`);
-  } else {
-    const user = users.find((item) =>
-      item.email === email &&
-      item.password === password &&
-      item.role === selectedRole
-    );
-
-    if (!user) {
-      showToast("Account no found. Check details or sign up first.");
-      return;
-    }
-
-    localStorage.setItem("kajiahUser", JSON.stringify(user));
-    showToast(`Welcome back, ${user.name}.`);
+  if (mode === "signup" && password !== $("authConfirmPassword").value) {
+    showToast("Password no match. Check am again.");
+    return;
   }
 
+  const oldUser = JSON.parse(localStorage.getItem("kajiahUser") || "null");
+
+  const user = {
+    name: mode === "signup"
+      ? $("authName").value.trim()
+      : oldUser?.name || email.split("@")[0],
+    phone: mode === "signup" ? $("authPhone").value.trim() : oldUser?.phone || "",
+    location: mode === "signup" ? $("authLocation").value.trim() : oldUser?.location || "",
+    email,
+    role
+  };
+
+  localStorage.setItem("kajiahUser", JSON.stringify(user));
+  showToast(mode === "signup" ? "Account created. Welcome to KAJIAH." : "Login successful.");
+
   setTimeout(() => {
-    window.location.href = selectedRole === "farmer"
-      ? "sell.html"
-      : "index.html#marketplace";
-  }, 800);
+    window.location.href = "profile.html";
+  }, 500);
 });
 
 updateAuthUI();
