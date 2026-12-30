@@ -16,8 +16,13 @@
       <a href="#safety">Trade safety</a>
     </nav>
     <div class="header-actions">
-  <a class="btn btn-outline" href="chat.html">Chat Room</a>
-  <button class="btn btn-primary" id="sellButton">Start selling</button>
+<a class="message-icon-btn" href="farmer.html" aria-label="Farmer notifications">
+  🔔
+  <span class="message-badge" id="messageBadge">3</span>
+</a>
+
+  <a class="btn btn-outline" href="login.html">Login</a>
+  <a class="btn btn-primary" href="sell.html">Post product</a>
 </div>
   </header>
 
@@ -29,7 +34,7 @@
         <p class="hero-text">Meet farmers, discover quality farm products and trade with confidence, wherever you are.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#marketplace">Explore products</a>
-          <button class="btn btn-outline" id="heroSell">I’m a farmer</button>
+          <a class="btn btn-outline" href="sell.html">I’m a farmer</a>
         </div>
         <div class="trust-line"><span class="trust-dot"></span> Built to bring farmers and buyers closer</div>
       </div>
@@ -290,5 +295,15 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
+  <script>
+  const farmerChats = JSON.parse(localStorage.getItem("kajiahFarmerChats") || "[]");
+  const unreadCount = farmerChats.length
+    ? farmerChats.reduce((sum, chat) => sum + (chat.unread || 0), 0)
+    : 3;
+
+  const badge = document.getElementById("messageBadge");
+  badge.textContent = unreadCount;
+  badge.hidden = unreadCount === 0;
+</script>
 </body>
 </html>

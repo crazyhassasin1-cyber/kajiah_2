@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAJIAH | Sell Farm Product</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">K</span> KAJIAH</a>
+    <nav>
+      <a href="index.html#marketplace">Marketplace</a>
+      <a href="sell.html">Sell product</a>
+      <a href="tracking.html">Track order</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-outline" href="login.html">Login</a>
+      <a class="btn btn-primary" href="sell.html">Post product</a>
+    </div>
+  </header>
+
+  <main class="payment-page">
+    <section class="payment-card">
+      <p class="eyebrow">SELL ON KAJIAH</p>
+      <h1>Post farm product</h1>
+      <p class="muted">Add product, price and quantity. Buyer go pay through KAJIAH escrow.</p>
+
+      <form id="sellForm" class="kajiah-form">
+        <label>Farmer name
+          <input id="farmerNameInput" type="text" placeholder="e.g. Adebayo Farms" required>
+        </label>
+
+        <label>Product name
+          <input id="productNameInput" type="text" placeholder="e.g. Fresh tomatoes" required>
+        </label>
+
+        <div class="form-row">
+          <label>Price (₦)
+            <input id="productPriceInput" type="number" min="1" placeholder="e.g. 18000" required>
+          </label>
+
+          <label>Unit
+            <select id="productUnitInput" required>
+              <option value="bag">Per bag</option>
+              <option value="crate">Per crate</option>
+              <option value="basket">Per basket</option>
+              <option value="kg">Per kg</option>
+              <option value="tonne">Per tonne</option>
+              <option value="piece">Per piece</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>Quantity available
+            <input id="productQuantityInput" type="number" min="1" placeholder="e.g. 50" required>
+          </label>
+
+          <label>Location
+            <input id="productLocationInput" type="text" placeholder="e.g. Ibadan, Oyo State" required>
+          </label>
+        </div>
+
+        <label>Category
+          <select id="productCategoryInput" required>
+            <option value="Vegetables">Vegetables</option>
+            <option value="Grains">Grains</option>
+            <option value="Fruits">Fruits</option>
+            <option value="Tubers">Tubers</option>
+            <option value="Livestock">Livestock</option>
+            <option value="Other">Other</option>
+          </select>
+        </label>
+
+        <label>Product photo
+          <input id="productPhotoInput" type="file" accept="image/*">
+        </label>
+
+        <img id="photoPreview" class="photo-preview" alt="Product preview" hidden>
+
+        <label>Description
+          <textarea id="productDescriptionInput" rows="4"
+            placeholder="Fresh harvest, delivery area, quality, minimum order..."></textarea>
+        </label>
+
+        <div class="escrow-box">
+          <strong>🛡️ KAJIAH commission: 10%</strong>
+          <p id="commissionPreview">Enter price to see wetin you go receive after sale.</p>
+        </div>
+
+        <button class="btn btn-primary full" type="submit">Post product</button>
+      </form>
+    </section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+  <script src="sell.js"></script>
+</body>
+</html>
