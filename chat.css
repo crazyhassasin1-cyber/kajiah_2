@@ -31,3 +31,23 @@
 .demo-note{font-size:11px;color:var(--muted);line-height:1.6}
 @media(max-width:1000px){.chat-page{grid-template-columns:260px 1fr}.deal-panel{grid-column:1/-1}}
 @media(max-width:700px){.chat-page{grid-template-columns:1fr;padding:14px}.chat-sidebar{order:2}.chat-main{min-height:600px}.message{max-width:88%}}
+.person{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:#fff;border:1px solid #e6eae2;border-radius:12px;padding:12px;margin-bottom:10px;cursor:pointer}
+.person.active{border-color:#236849;background:#f1f6e9}
+.person small{display:block;color:#6c796f;margin-top:3px}
+.avatar.small{width:36px;height:36px;font-size:14px}
+.message{max-width:75%;padding:12px 14px;border-radius:14px;margin:10px 0;line-height:1.5;font-size:14px}
+.message.buyer{background:#174c37;color:#fff;margin-left:auto}
+.message.farmer{background:#eef3ea;color:#1c2c23}
+.offer-card{background:#fff8e9;border:1px solid #f0e1bf;border-radius:14px;padding:16px;margin:14px 0;max-width:85%}
+.offer-card p{margin:6px 0}
+.offer-card small{color:#6c796f}
+.offer-actions{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.offer-actions button,.send-counter{border:0;border-radius:8px;padding:10px 13px;font-weight:700;cursor:pointer}
+.accept-offer{background:#174c37;color:#fff}
+.counter-offer{background:#d9edb5;color:#174c37}
+.decline-offer{background:#f3d7d7;color:#7a1f1f}
+.counter-box{display:flex;gap:8px;margin-top:12px}
+.counter-box input{flex:1;padding:11px;border:1px solid #dfe6da;border-radius:8px}
+.send-counter{background:#174c37;color:#fff}
+.pay-now-btn.disabled{opacity:.55}
+

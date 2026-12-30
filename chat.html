@@ -16,6 +16,9 @@
     <a href="index.html#safety">Trade safety</a>
   </nav>
   <a class="btn btn-primary" href="index.html">Back to Market</a>
+  <a class="btn btn-primary" href="payment.html?product=Premium%20brown%20rice&amount=48000">
+  Pay now
+</a>
 </header>
 
 <main class="chat-page">
@@ -33,12 +36,24 @@
 
   <section class="chat-main">
     <div class="chat-header">
-      <div class="avatar" id="farmerAvatar">C</div>
-      <div>
-        <h2 id="farmerName">Chika Farms</h2>
-        <p><span class="online-dot"></span> Online · <span id="farmerLocation">Nigeria</span> · ✓ Verified</p>
-      </div>
-    </div>
+  <div class="avatar" id="farmerAvatar">C</div>
+
+  <div class="chat-farmer-info">
+    <h2 id="farmerName">Chika Farms</h2>
+    <p>
+      <span class="online-dot"></span>
+      Online · <span id="farmerLocation">Nigeria</span> · ✓ Verified
+    </p>
+  </div>
+
+  <a
+    class="btn btn-primary pay-now-btn"
+    id="payNowButton"
+    href="payment.html?product=Premium%20brown%20rice&amount=48000"
+  >
+    Pay now
+  </a>
+</div>
 
     <div class="product-bar" id="productBar">
       Discussing: <strong id="productName">Premium brown rice</strong>

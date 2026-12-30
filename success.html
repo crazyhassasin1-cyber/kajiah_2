@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAJIAH | Payment Successful</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">K</span> KAJIAH</a>
+    <a class="btn btn-primary" href="index.html">Back to Market</a>
+  </header>
+
+  <main class="payment-page">
+    <section class="payment-card success-card">
+      <div class="success-icon">✓</div>
+      <p class="eyebrow">PAYMENT SUCCESSFUL</p>
+      <h1>Money don enter escrow</h1>
+      <p class="muted">
+        KAJIAH go hold the money until you confirm delivery.
+        Farmer go receive payment after confirmation.
+      </p>
+
+      <div class="order-box">
+        <div><span>Order ID</span><strong id="orderId">KJ-00000000</strong></div>
+        <div><span>Product</span><strong id="successProduct">Farm product</strong></div>
+        <div><span>Farmer</span><strong id="successFarmer">Verified farmer</strong></div>
+        <div><span>Quantity</span><strong id="successQuantity">1</strong></div>
+        <div><span>Payment method</span><strong id="successMethod">OPay</strong></div>
+        <div class="total-row">
+          <span>Amount paid</span>
+          <strong id="successAmount">₦0</strong>
+        </div>
+      </div>
+
+      <a class="btn btn-primary full" id="trackOrderBtn" href="tracking.html">
+        Track order
+      </a>
+
+      <button class="btn btn-outline full" id="confirmDelivery" type="button">
+        Confirm delivery
+      </button>
+
+      <button class="btn btn-outline full" id="reportProblem" type="button">
+        Report problem
+      </button>
+
+      <p class="payment-note" id="successNote">
+        Demo only. Real payment confirmation go come from fintech webhook.
+      </p>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+    const params = new URLSearchParams(window.location.search);
+    const amount = Number(params.get("amount") || 0);
+
+    $("orderId").textContent = params.get("order") || "KJ-00000000";
+    $("successProduct").textContent = params.get("product") || "Farm product";
+    $("successFarmer").textContent = params.get("farmer") || "Verified farmer";
+    $("successQuantity").textContent = params.get("quantity") || "1";
+    $("successMethod").textContent = params.get("method") || "Fintech";
+    $("successAmount").textContent = "₦" + amount.toLocaleString("en-NG");
+    $("trackOrderBtn").href = `tracking.html?${params.toString()}`;
+
+    function showToast(message) {
+      const toast = $("toast");
+      toast.textContent = message;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 3000);
+    }
+
+    $("confirmDelivery").addEventListener("click", () => {
+      $("successNote").textContent =
+        "Delivery confirmed. Farmer payment released: 90% to farmer, 10% KAJIAH fee.";
+      showToast("Delivery confirmed. Payment released to farmer.");
+    });
+
+    $("reportProblem").addEventListener("click", () => {
+      $("successNote").textContent =
+        "Problem reported. KAJIAH support go review before releasing escrow money.";
+      showToast("Problem reported. Escrow money still protected.");
+    });
+  </script>
+</body>
+</html>

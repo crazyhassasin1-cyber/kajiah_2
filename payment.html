@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAJIAH | Payment</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">K</span> KAJIAH</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html#marketplace">Marketplace</a>
+      <a href="index.html#how-it-works">How it works</a>
+      <a href="index.html#safety">Trade safety</a>
+    </nav>
+  </header>
+
+  <main class="payment-page">
+    <section class="payment-card">
+      <p class="eyebrow">SECURE CHECKOUT</p>
+      <h1>Complete your payment</h1>
+      <p class="muted">Review the order before you pay. Do not pay outside KAJIAH checkout.</p>
+
+      <div class="order-box">
+        <div><span>Product</span><strong id="productName">Farm product</strong></div>
+        <div><span>Farmer</span><strong id="farmerName">Verified farmer</strong></div>
+        <div><span>Unit price</span><strong id="unitPriceAmount">₦0</strong></div>
+        <div><span>Quantity</span><strong id="quantityAmount">1</strong></div>
+        <div><span>Product total</span><strong id="productAmount">₦0</strong></div>
+        <div><span>Delivery fee</span><strong id="deliveryAmount">₦0</strong></div>
+        <div><span>KAJIAH commission (10%)</span><strong id="commissionAmount">₦0</strong></div>
+        <div><span>Farmer receives</span><strong id="sellerAmount">₦0</strong></div>
+        <div class="total-row"><span>Total to pay</span><strong id="totalAmount">₦0</strong></div>
+      </div>
+
+      <div class="escrow-box">
+        <strong>🛡️ KAJIAH Buyer Protection</strong>
+        <p>Your money is held safely by KAJIAH until you confirm delivery. Farmer receives payment after confirmation.</p>
+      </div>
+
+      <div class="bank-card" aria-label="Card preview">
+        <div class="bank-card-top">
+          <span>KAJIAH PAY</span>
+          <span class="card-brand">CARD</span>
+        </div>
+        <div class="card-chip"></div>
+        <div class="card-number" id="cardNumberPreview">•••• •••• •••• ••••</div>
+        <div class="bank-card-bottom">
+          <div>
+            <small>Card holder</small>
+            <strong id="cardNamePreview">YOUR NAME</strong>
+          </div>
+          <div>
+            <small>Expires</small>
+            <strong id="cardExpiryPreview">MM/YY</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="fintech-showcase">
+        <div class="phone-mockup" aria-label="KAJIAH fintech app preview">
+          <div class="phone-notch"></div>
+          <div class="app-header">
+            <span>KAJIAH</span>
+            <small>Buyer Protection</small>
+          </div>
+          <div class="app-balance">
+            <small>Amount to pay</small>
+            <strong id="appAmountPreview">₦0</strong>
+            <span id="appProductPreview">Farm product</span>
+          </div>
+          <div class="app-actions">
+            <div><b>▣</b><small>Card</small></div>
+            <div><b>⇄</b><small>Transfer</small></div>
+            <div><b>#</b><small>USSD</small></div>
+            <div><b>🛡️</b><small>Escrow</small></div>
+          </div>
+          <div class="app-transaction">
+            <div>
+              <strong>Farmer payment</strong>
+              <small>Released after delivery</small>
+            </div>
+            <b id="appFarmerPreview">₦0</b>
+          </div>
+          <div class="app-transaction">
+            <div>
+              <strong>KAJIAH fee</strong>
+              <small>10% commission</small>
+            </div>
+            <b id="appFeePreview">₦0</b>
+          </div>
+          <button class="app-pay-button" type="button">Pay securely</button>
+        </div>
+
+        <div class="fintech-text">
+          <p class="eyebrow">KAJIAH PAY</p>
+          <h2>Pay like fintech, trade like market.</h2>
+          <p>Card, transfer or USSD. Your money stays protected until you confirm that the farmer delivered correct quantity and quality.</p>
+          <ul>
+            <li>✓ Escrow protection</li>
+            <li>✓ Instant payment record</li>
+            <li>✓ Farmer paid after confirmation</li>
+          </ul>
+        </div>
+      </div>
+
+      <form id="paymentForm">
+        <label>Full name
+          <input id="buyerName" type="text" placeholder="Your full name" required>
+        </label>
+
+        <label>Email address
+          <input id="buyerEmail" type="email" placeholder="you@example.com" required>
+        </label>
+
+        <label>Phone number
+          <input id="buyerPhone" type="tel" placeholder="0800 000 0000" required>
+        </label>
+
+        <label>Delivery address
+          <input id="deliveryAddress" type="text" placeholder="Street, city, state" required>
+        </label>
+
+        <label>Delivery option
+          <select id="deliveryOption" required>
+            <option value="0">Pickup - ₦0</option>
+            <option value="2500" selected>Within city - ₦2,500</option>
+            <option value="outside">Outside city - farmer confirms fee</option>
+          </select>
+        </label>
+
+        <p class="delivery-warning" id="deliveryWarning" hidden>
+          Outside-city delivery fee never confirm yet. Agree delivery fee with farmer in chat before payment.
+        </p>
+
+        <label class="fintech-dropdown-label">
+          Pay with fintech app
+          <select id="fintechDropdown" required>
+            <option value="">Select fintech</option>
+            <option value="paystack">Paystack</option>
+            <option value="flutterwave">Flutterwave</option>
+            <option value="opay">OPay</option>
+            <option value="palmpay">PalmPay</option>
+            <option value="moniepoint">Moniepoint</option>
+            <option value="card">Debit card</option>
+          </select>
+        </label>
+
+        <p class="selected-fintech" id="selectedFintech" hidden></p>
+
+        <button class="btn btn-primary full" type="submit" id="payButton">Pay now</button>
+
+        <p class="payment-note">
+          Demo checkout. Real payment will connect to Paystack or Flutterwave later.
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <div class="fintech-modal-backdrop" id="fintechModal" hidden>
+    <div class="fintech-modal">
+      <button class="fintech-close" id="closeFintechModal" type="button" aria-label="Close">×</button>
+
+      <div class="fintech-modal-head">
+        <span class="method-logo" id="modalLogo">O</span>
+        <div>
+          <h2 id="providerTitle">Pay with OPay</h2>
+          <p id="providerText">Enter your OPay number to continue.</p>
+        </div>
+      </div>
+
+      <div id="walletFields" hidden>
+        <label>
+          <span id="walletLabel">OPay account number</span>
+          <input id="walletAccount" type="tel" inputmode="numeric"
+            placeholder="e.g. OPay number: 0803 123 4567" maxlength="11">
+        </label>
+
+        <label>Amount to pay
+          <input id="walletAmount" type="text" placeholder="₦0" readonly>
+        </label>
+
+        <p class="wallet-note" id="walletNote">
+          You will enter PIN/password inside the fintech app.
+        </p>
+      </div>
+
+      <div id="cardFields" hidden>
+        <label>Card number
+          <input id="cardNumber" type="text" inputmode="numeric"
+            placeholder="1234 5678 9012 3456" maxlength="19">
+        </label>
+
+        <div class="card-row">
+          <label>Expiry date
+            <input id="cardExpiry" type="text" inputmode="numeric"
+              placeholder="MM/YY" maxlength="5">
+          </label>
+
+          <label>CVV
+            <input id="cardCvv" type="password" inputmode="numeric"
+              placeholder="123" maxlength="4">
+          </label>
+        </div>
+
+        <label>Amount to pay
+          <input id="cardAmount" type="text" placeholder="₦0" readonly>
+        </label>
+      </div>
+
+      <div id="gatewayFields" hidden>
+        <label>Amount to pay
+          <input id="gatewayAmount" type="text" placeholder="₦0" readonly>
+        </label>
+        <p class="wallet-note" id="gatewayNote">
+          Secure checkout will open after you continue.
+        </p>
+      </div>
+
+      <button class="btn btn-primary full" id="confirmFintech" type="button">
+        Continue
+      </button>
+    </div>
+  </div>
+
+  <div class="redirect-screen" id="redirectScreen" hidden>
+    <div class="redirect-card">
+      <span class="method-logo redirect-logo" id="redirectLogo">O</span>
+      <h2 id="redirectTitle">Redirecting to OPay...</h2>
+      <p id="redirectText">Please wait. You will approve payment inside OPay.</p>
+      <div class="redirect-spinner"></div>
+      <strong id="redirectAmount">₦0</strong>
+      <small>Do not close this page</small>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="payment.js"></script>
+</body>
+</html>

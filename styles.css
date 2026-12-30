@@ -20,3 +20,394 @@
   object-fit:cover;
   display:block;
 }
+.payment-page{padding:70px 7%;background:#f7f8f1;min-height:80vh}
+.payment-card{max-width:640px;margin:auto;background:#fff;border:1px solid #e6eae2;border-radius:16px;padding:34px;box-shadow:0 18px 50px #183b2812}
+.payment-card h1{font:800 34px Manrope,sans-serif;letter-spacing:-1px;margin:0 0 10px;color:#174c37}
+.order-box{background:#f5f7f1;border-radius:12px;padding:18px;margin:24px 0;display:grid;gap:13px}
+.order-box div{display:flex;justify-content:space-between;gap:20px;font-size:14px}
+.order-box span{color:#6c796f}
+.total-row{border-top:1px solid #dfe6da;padding-top:13px;font-size:16px}
+#paymentForm{display:grid;gap:15px}
+#paymentForm label{display:grid;gap:7px;font-size:13px;font-weight:700;color:#526158}
+#paymentForm input,#paymentForm select{padding:13px;border:1px solid #e6eae2;border-radius:8px;font:14px "DM Sans",sans-serif}
+.payment-note{font-size:12px;color:#6c796f;text-align:center;margin:0}
+@media(max-width:650px){.payment-page{padding:35px 5%}.payment-card{padding:24px 18px}}
+.chat-header{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.chat-farmer-info{
+  flex:1;
+}
+
+.pay-now-btn{
+  margin-left:auto;
+  text-decoration:none;
+  white-space:nowrap;
+}
+.bank-card{
+  background:linear-gradient(135deg,#174c37,#236849 55%,#7fae53);
+  color:#fff;
+  border-radius:18px;
+  padding:24px;
+  margin:24px 0;
+  box-shadow:0 18px 40px #174c3733;
+  min-height:190px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+.bank-card-top,.bank-card-bottom{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:20px;
+}
+.bank-card-top{
+  font:800 15px Manrope,sans-serif;
+  letter-spacing:2px;
+}
+.card-brand{
+  background:#ffffff22;
+  padding:6px 10px;
+  border-radius:20px;
+  font-size:11px;
+}
+.card-chip{
+  width:46px;
+  height:34px;
+  border-radius:7px;
+  background:linear-gradient(135deg,#f3d27a,#c99b2f);
+}
+.card-number{
+  font:700 clamp(19px,4vw,27px) Manrope,sans-serif;
+  letter-spacing:2px;
+}
+.bank-card-bottom small{
+  display:block;
+  color:#d9edb5;
+  font-size:10px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  margin-bottom:4px;
+}
+.bank-card-bottom strong{
+  font-size:14px;
+  text-transform:uppercase;
+}
+.card-row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+}
+.escrow-box{background:#f1f6e9;border:1px solid #cfe3bd;border-radius:12px;padding:16px;margin:0 0 24px}
+.escrow-box strong{color:#174c37}
+.escrow-box p{margin:7px 0 0;color:#526158;font-size:13px;line-height:1.6}
+.delivery-warning{background:#fff8e9;border:1px solid #f0e1bf;color:#655d4e;border-radius:9px;padding:12px;font-size:13px;line-height:1.6;margin:0}
+#payButton:disabled{opacity:.55;cursor:not-allowed}
+.fintech-showcase{
+  display:grid;
+  grid-template-columns:230px 1fr;
+  gap:28px;
+  align-items:center;
+  background:#f7f8f1;
+  border:1px solid #e6eae2;
+  border-radius:18px;
+  padding:24px;
+  margin:24px 0;
+}
+.phone-mockup{
+  width:220px;
+  min-height:430px;
+  margin:auto;
+  background:#10251b;
+  border:8px solid #10251b;
+  border-radius:34px;
+  overflow:hidden;
+  box-shadow:0 24px 50px #174c3733;
+  color:#fff;
+  padding:18px;
+  position:relative;
+}
+.phone-notch{
+  width:78px;
+  height:20px;
+  background:#10251b;
+  border-radius:0 0 14px 14px;
+  position:absolute;
+  top:0;
+  left:50%;
+  transform:translateX(-50%);
+}
+.app-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin:18px 0;
+  font:800 15px Manrope,sans-serif;
+  letter-spacing:1px;
+}
+.app-header small{
+  background:#d9edb5;
+  color:#174c37;
+  padding:5px 8px;
+  border-radius:20px;
+  font-size:9px;
+  letter-spacing:0;
+}
+.app-balance{
+  background:linear-gradient(135deg,#236849,#7fae53);
+  border-radius:18px;
+  padding:18px;
+}
+.app-balance small,.app-balance span{
+  display:block;
+  color:#e6f3d8;
+  font-size:11px;
+}
+.app-balance strong{
+  display:block;
+  font:800 28px Manrope,sans-serif;
+  margin:6px 0;
+}
+.app-actions{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:8px;
+  margin:18px 0;
+  text-align:center;
+}
+.app-actions div{
+  background:#ffffff14;
+  border-radius:13px;
+  padding:11px 4px;
+}
+.app-actions b{
+  display:block;
+  font-size:17px;
+  margin-bottom:5px;
+}
+.app-actions small{
+  font-size:9px;
+  color:#d9edb5;
+}
+.app-transaction{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  background:#ffffff10;
+  border-radius:13px;
+  padding:13px;
+  margin-bottom:10px;
+  font-size:12px;
+}
+.app-transaction small{
+  display:block;
+  color:#b9c9bd;
+  margin-top:3px;
+  font-size:10px;
+}
+.app-pay-button{
+  width:100%;
+  border:0;
+  border-radius:12px;
+  padding:14px;
+  background:#d9edb5;
+  color:#174c37;
+  font-weight:800;
+  margin-top:8px;
+}
+.fintech-text h2{
+  font:800 28px/1.2 Manrope,sans-serif;
+  letter-spacing:-1px;
+  color:#174c37;
+  margin:0 0 12px;
+}
+.fintech-text p{
+  color:#6c796f;
+  line-height:1.7;
+  font-size:14px;
+}
+.fintech-text ul{
+  list-style:none;
+  padding:0;
+  margin:18px 0 0;
+  display:grid;
+  gap:9px;
+  font-size:13px;
+  font-weight:700;
+  color:#236849;
+}
+@media(max-width:700px){
+  .fintech-showcase{grid-template-columns:1fr;text-align:center}
+  .fintech-text ul{text-align:left;max-width:260px;margin-inline:auto}
+}
+.payment-methods{display:grid;gap:10px}
+.payment-methods-title{font-size:13px;font-weight:800;color:#174c37;margin:4px 0}
+.method-card{display:flex!important;align-items:center;gap:12px;border:1px solid #e6eae2;border-radius:13px;padding:13px;cursor:pointer;background:#fff}
+.method-card:has(input:checked){border-color:#236849;background:#f1f6e9}
+.method-card input{accent-color:#174c37}
+.method-card small{display:block;color:#6c796f;font-weight:400;margin-top:2px}
+.method-logo{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:#fff;font:800 18px Manrope,sans-serif;flex-shrink:0}
+.paystack-logo{background:#00c3f7}
+.flutterwave-logo{background:#f5a623}
+.opay-logo{background:#1dcf9f}
+.palmpay-logo{background:#6c3df4}
+.moniepoint-logo{background:#0357ee}
+.card-logo{background:#174c37}
+.provider-box{background:#f7f8f1;border:1px solid #e6eae2;border-radius:12px;padding:15px}
+.provider-box strong{color:#174c37}
+.provider-box p{margin:6px 0 0;color:#6c796f;font-size:13px;line-height:1.6}
+#cardFields{display:grid;gap:15px}
+#cardFields[hidden]{display:none}
+.fintech-dropdown-label{
+  display:grid;
+  gap:7px;
+  font-size:13px;
+  font-weight:800;
+  color:#174c37;
+}
+#fintechDropdown{
+  width:100%;
+  padding:14px;
+  border:1px solid #cfe3bd;
+  border-radius:12px;
+  background:#f1f6e9;
+  color:#174c37;
+  font:700 15px "DM Sans",sans-serif;
+  outline-color:#236849;
+  cursor:pointer;
+}
+#walletFields{display:grid;gap:15px;background:#f1f6e9;border:1px solid #cfe3bd;border-radius:13px;padding:16px}
+#walletFields[hidden]{display:none}
+#walletFields label{display:grid;gap:7px;font-size:13px;font-weight:700;color:#526158}
+#walletFields input{padding:13px;border:1px solid #dfe6da;border-radius:8px;font:14px "DM Sans",sans-serif;background:#fff}
+#walletAmount{font-weight:800;color:#174c37;background:#e6f3d8!important}
+.wallet-note{margin:0;font-size:12px;line-height:1.6;color:#526158}
+.fintech-modal-backdrop{position:fixed;inset:0;background:#10251bd9;z-index:50;display:grid;place-items:center;padding:18px}
+.fintech-modal-backdrop[hidden]{display:none}
+.fintech-modal{width:min(460px,100%);background:#fff;border-radius:20px;padding:26px;position:relative;box-shadow:0 24px 60px #0004;display:grid;gap:18px}
+.fintech-close{position:absolute;right:16px;top:12px;border:0;background:#f1f6e9;width:36px;height:36px;border-radius:50%;font-size:22px;cursor:pointer}
+.fintech-modal-head{display:flex;gap:14px;align-items:center;padding-right:42px}
+.fintech-modal-head h2{font:800 23px Manrope,sans-serif;color:#174c37;margin:0}
+.fintech-modal-head p{margin:5px 0 0;color:#6c796f;font-size:13px;line-height:1.6}
+#walletFields,#cardFields,#gatewayFields{display:grid;gap:15px}
+#walletFields[hidden],#cardFields[hidden],#gatewayFields[hidden]{display:none}
+.fintech-modal label{display:grid;gap:7px;font-size:13px;font-weight:700;color:#526158}
+.fintech-modal input{padding:13px;border:1px solid #dfe6da;border-radius:9px;font:14px "DM Sans",sans-serif}
+#walletAmount,#cardAmount,#gatewayAmount{font-weight:800;color:#174c37;background:#e6f3d8}
+.selected-fintech{background:#f1f6e9;border:1px solid #cfe3bd;color:#174c37;border-radius:10px;padding:12px;font-size:13px;font-weight:700;margin:0}
+.redirect-screen{
+  position:fixed;inset:0;background:#10251b;z-index:80;
+  display:grid;place-items:center;padding:20px;
+}
+.redirect-screen[hidden]{display:none}
+.redirect-card{
+  width:min(420px,100%);background:#fff;border-radius:22px;
+  padding:34px 26px;text-align:center;display:grid;gap:14px;
+  justify-items:center;box-shadow:0 24px 60px #0005;
+}
+.redirect-logo{width:64px;height:64px;border-radius:18px;font-size:28px}
+.redirect-card h2{
+  font:800 26px Manrope,sans-serif;color:#174c37;margin:0;
+}
+.redirect-card p{color:#6c796f;line-height:1.7;margin:0;font-size:14px}
+.redirect-card strong{font:800 24px Manrope,sans-serif;color:#174c37}
+.redirect-card small{color:#6c796f}
+.redirect-spinner{
+  width:42px;height:42px;border-radius:50%;
+  border:5px solid #d9edb5;border-top-color:#174c37;
+  animation:spin .8s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.success-card{text-align:center}
+.success-card .order-box{text-align:left}
+.success-icon{
+  width:72px;height:72px;border-radius:50%;
+  background:#174c37;color:#fff;display:grid;place-items:center;
+  font-size:36px;font-weight:800;margin:0 auto 20px;
+}
+.success-card .btn{margin-top:12px}
+.tracking-card .btn{margin-top:12px}
+.delivery-code-box{
+  background:#174c37;color:#fff;border-radius:16px;
+  padding:20px;text-align:center;margin:20px 0;
+}
+.delivery-code-box span{font-size:12px;color:#d9edb5;font-weight:700}
+.delivery-code-box strong{
+  display:block;font:800 38px Manrope,sans-serif;
+  letter-spacing:8px;margin:8px 0;
+}
+.delivery-code-box p{margin:0;color:#e6f3d8;font-size:13px;line-height:1.6}
+.tracking-timeline{display:grid;gap:0;margin:24px 0}
+.tracking-step{
+  display:flex;gap:14px;position:relative;padding:0 0 26px;
+  color:#8a968d;
+}
+.tracking-step::before{
+  content:"";position:absolute;left:17px;top:38px;bottom:0;
+  width:2px;background:#dfe6da;
+}
+.tracking-step:last-child{padding-bottom:0}
+.tracking-step:last-child::before{display:none}
+.tracking-dot{
+  width:36px;height:36px;border-radius:50%;flex:0 0 36px;
+  display:grid;place-items:center;background:#eef2ea;
+  font-weight:800;z-index:1;
+}
+.tracking-step strong{display:block;color:#526158;font-size:15px}
+.tracking-step small{display:block;margin-top:4px;line-height:1.5}
+.tracking-step.active{color:#174c37}
+.tracking-step.active .tracking-dot{background:#d9edb5;color:#174c37}
+.tracking-step.active strong{color:#174c37}
+.tracking-step.done{color:#236849}
+.tracking-step.done .tracking-dot{background:#174c37;color:#fff}
+.tracking-step.done::before{background:#174c37}
+.tracking-status{
+  background:#f1f6e9;border:1px solid #cfe3bd;color:#174c37;
+  border-radius:10px;padding:13px;font-weight:800;font-size:14px;
+}
+.confirm-delivery-box{
+  display:grid;gap:12px;background:#f7f8f1;
+  border:1px solid #e6eae2;border-radius:14px;
+  padding:16px;margin-top:14px;
+}
+.confirm-delivery-box label{
+  display:grid;gap:7px;font-size:13px;font-weight:700;color:#526158;
+}
+.confirm-delivery-box input{
+  padding:13px;border:1px solid #dfe6da;border-radius:9px;
+  font:16px "DM Sans",sans-serif;text-align:center;letter-spacing:4px;
+}
+/* Tracking page fix */
+.tracking-card .btn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  box-sizing:border-box;
+  text-align:center;
+  text-decoration:none;
+  margin-top:12px;
+}
+
+.tracking-card .btn-outline{
+  background:#fff;
+  border:1px solid #cfe3bd;
+  color:#174c37;
+  padding:14px 18px;
+  border-radius:10px;
+  font-weight:800;
+  cursor:pointer;
+}
+
+.confirm-delivery-box[hidden]{
+  display:none !important;
+}
+
+.tracking-card .payment-note{
+  margin-top:16px;
+  clear:both;
+}

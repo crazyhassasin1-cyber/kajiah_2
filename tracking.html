@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAJIAH | Track Order</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">K</span> KAJIAH</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html#marketplace">Marketplace</a>
+      <a href="tracking.html">Track order</a>
+      <a href="index.html#safety">Trade safety</a>
+    </nav>
+  </header>
+
+  <main class="payment-page">
+    <section class="payment-card tracking-card">
+      <p class="eyebrow">ORDER TRACKING</p>
+      <h1>Where is your order?</h1>
+      <p class="muted">Your money dey escrow until delivery confirm.</p>
+
+      <div class="order-box">
+        <div><span>Order ID</span><strong id="trackOrderId">KJ-00000000</strong></div>
+        <div><span>Product</span><strong id="trackProduct">Farm product</strong></div>
+        <div><span>Farmer</span><strong id="trackFarmer">Verified farmer</strong></div>
+        <div><span>Quantity</span><strong id="trackQuantity">1</strong></div>
+        <div><span>Payment method</span><strong id="trackMethod">OPay</strong></div>
+        <div class="total-row"><span>Amount in escrow</span><strong id="trackAmount">₦0</strong></div>
+      </div>
+
+      <div class="delivery-code-box">
+        <span>Delivery confirmation code</span>
+        <strong id="deliveryCode">0000</strong>
+        <p>Give this code to farmer/rider only after you receive correct product.</p>
+      </div>
+
+      <div class="tracking-timeline" id="trackingTimeline">
+        <div class="tracking-step" data-step="0">
+          <span class="tracking-dot">✓</span>
+          <div><strong>Payment received</strong><small>Money don enter KAJIAH escrow</small></div>
+        </div>
+
+        <div class="tracking-step" data-step="1">
+          <span class="tracking-dot">2</span>
+          <div><strong>Farmer preparing order</strong><small>Farmer dey pack your product</small></div>
+        </div>
+
+        <div class="tracking-step" data-step="2">
+          <span class="tracking-dot">3</span>
+          <div><strong>Order dispatched</strong><small>Product don leave farmer</small></div>
+        </div>
+
+        <div class="tracking-step" data-step="3">
+          <span class="tracking-dot">4</span>
+          <div><strong>Out for delivery</strong><small>Rider dey come your side</small></div>
+        </div>
+
+        <div class="tracking-step" data-step="4">
+          <span class="tracking-dot">5</span>
+          <div><strong>Delivered</strong><small>Confirm delivery to release farmer money</small></div>
+        </div>
+      </div>
+
+      <p class="tracking-status" id="trackingStatus">
+        Status: Payment received
+      </p>
+
+      <button class="btn btn-primary full" id="advanceStatus" type="button">
+        Simulate next status
+      </button>
+
+      <div class="confirm-delivery-box" id="confirmBox" hidden>
+        <label>Enter delivery code
+          <input id="confirmCodeInput" type="text" inputmode="numeric"
+            placeholder="Enter 4-digit code" maxlength="4">
+        </label>
+        <button class="btn btn-primary full" id="confirmDeliveryBtn" type="button">
+          Confirm delivery and release payment
+        </button>
+      </div>
+
+      <button class="btn btn-outline full" id="reportProblemBtn" type="button">
+        Report problem
+      </button>
+
+      <a class="btn btn-outline full" href="index.html">Back to Market</a>
+
+      <p class="payment-note" id="trackingNote">
+        Demo tracking. Real status go update from farmer dashboard/backend.
+      </p>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="tracking.js"></script>
+</body>
+</html>
