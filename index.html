@@ -13,17 +13,16 @@
     <nav aria-label="Main navigation">
       <a href="#marketplace">Marketplace</a>
       <a href="#how-it-works">How it works</a>
+      <a href="#reviews">Reviews</a>
       <a href="#safety">Trade safety</a>
     </nav>
     <div class="header-actions">
-<a class="message-icon-btn" href="farmer.html" aria-label="Farmer notifications">
-  🔔
-  <span class="message-badge" id="messageBadge">3</span>
-</a>
-
-  <a class="btn btn-outline" href="login.html">Login</a>
-  <a class="btn btn-primary" href="sell.html">Post product</a>
-</div>
+      <a class="message-icon-btn" href="farmer.html" aria-label="Farmer notifications">
+        🔔
+        <span class="message-badge" id="messageBadge">3</span>
+      </a>
+      <button class="btn btn-outline" id="authHeaderBtn" type="button">Profile</button>
+    </div>
   </header>
 
   <main>
@@ -34,246 +33,163 @@
         <p class="hero-text">Meet farmers, discover quality farm products and trade with confidence, wherever you are.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#marketplace">Explore products</a>
-          <a class="btn btn-outline" href="sell.html">I’m a farmer</a>
+          <button class="btn btn-primary" id="signupBtn" type="button">Sign up</button>
+          <button class="btn btn-outline" id="intentBtn" type="button">I’m a farmer</button>
         </div>
         <div class="trust-line"><span class="trust-dot"></span> Built to bring farmers and buyers closer</div>
       </div>
       <div class="hero-art" role="img" aria-label="Fresh farm produce">
-  <div class="art-circle"></div>
-
-  <div class="produce produce-one">
-    <img src="images/engin-akyurt-uDtO1mko__w-unsplash.jpg" alt="Fresh avocado">
-  </div>
-
-  <div class="produce produce-two">
-    <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?w=600&q=80" alt="Fresh corn">
-  </div>
-
-  <div class="produce produce-three">
-    <img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?w=600&q=80" alt="Fresh tomatoes">
-  </div>
-
-  <div class="art-label"><strong>From farm</strong><br>to your market</div>
-</div>
+        <div class="art-circle"></div>
+        <div class="produce produce-one">
+          <img src="images/engin-akyurt-uDtO1mko__w-unsplash.jpg" alt="Fresh avocado">
+        </div>
+        <div class="produce produce-two">
+          <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?w=600&q=80" alt="Fresh corn">
+        </div>
+        <div class="produce produce-three">
+          <img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?w=600&q=80" alt="Fresh tomatoes">
+        </div>
+        <div class="art-label"><strong>From farm</strong><br>to your market</div>
+      </div>
     </section>
 
     <section class="search-panel" aria-label="Find farm products">
-      <div class="search-field"><label for="searchInput">What are you looking for?</label><input id="searchInput" type="search" placeholder="Try rice, cocoa, tomatoes..."></div>
-      <div class="search-field"><label for="categoryFilter">Product category</label><select id="categoryFilter"><option value="all">All categories</option><option>Grains</option><option>Fruits</option><option>Vegetables</option><option>Cash crops</option></select></div>
+      <div class="search-field">
+        <label for="searchInput">What are you looking for?</label>
+        <input id="searchInput" type="search" placeholder="Try rice, cocoa, tomatoes...">
+      </div>
+      <div class="search-field">
+        <label for="categoryFilter">Product category</label>
+        <select id="categoryFilter">
+          <option value="all">All categories</option>
+          <option>Grains</option>
+          <option>Fruits</option>
+          <option>Vegetables</option>
+          <option>Cash crops</option>
+        </select>
+      </div>
       <button class="btn btn-primary search-button" id="searchButton">Find products</button>
     </section>
 
     <section class="section" id="marketplace">
-      <div class="section-heading"><div><p class="eyebrow">THE MARKETPLACE</p><h2>Fresh from the source</h2><p class="muted">Explore products listed by farmers and agricultural suppliers.</p></div><span class="market-tag">🌱 Direct farmer connections</span></div>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE MARKETPLACE</p>
+          <h2>Fresh from the source</h2>
+          <p class="muted">Explore products listed by farmers and agricultural suppliers.</p>
+        </div>
+        <span class="market-tag">🌱 Direct farmer connections</span>
+      </div>
+
       <div class="product-grid" id="productGrid">
-       <article class="product-card" data-category="Grains" data-search="brown rice grains nigeria">
-  <div class="product-image rice">
-    <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=800&q=80" alt="Premium brown rice">
-    <small>GRAINS</small>
-  </div>
-
-  <div class="product-info">
-    <div class="product-title">
-      <h3>Premium brown rice</h3>
-      <span class="verified">✓ Verified</span>
-    </div>
-
-    <p class="seller">Chika Farms · Nigeria</p>
-
-    <div class="price-row">
-      <strong>₦48,000 <small>/ 50kg</small></strong>
-      <span>In stock</span>
-    </div>
-
-    <button class="btn btn-primary full buy-button" data-product="Premium brown rice" data-price="48000">
-      Contact seller
-    </button>
-  </div>
-</article>
-       <article class="product-card" data-category="Cash crops" data-search="cocoa beans cash crops ghana">
-  <div class="product-image cocoa">
-    <img src="images/coco_beans.jpg" alt="Dried cocoa beans">
-    <small>CASH CROPS</small>
-  </div>
-
-  <div class="product-info">
-    <div class="product-title">
-      <h3>Dried cocoa beans</h3>
-      <span class="verified">✓ Verified</span>
-    </div>
-
-    <p class="seller">Adusei Agro · Ghana</p>
-
-    <div class="price-row">
-      <strong>₵2,400 <small>/ 100kg</small></strong>
-      <span>In stock</span>
-    </div>
-
-    <button class="btn btn-primary full buy-button" data-product="Dried cocoa beans" data-price="2400">
-      Contact seller
-    </button>
-  </div>
-</article>
-        <article class="product-card" data-category="Fruits" data-search="mango mangoes fruits kenya">
-  <div class="product-image mango">
-    <img src="images/jacqueline-brandwayn-McxsrN3WW48-unsplash.jpg" alt="Fresh mangoes">
-    <small>FRUITS</small>
-  </div>
-
-  <div class="product-info">
-    <div class="product-title">
-      <h3>Fresh mangoes</h3>
-      <span class="verified">✓ Verified</span>
-    </div>
-
-    <p class="seller">Sunrise Growers · Kenya</p>
-
-    <div class="price-row">
-      <strong>KSh 3,500 <small>/ crate</small></strong>
-      <span>In stock</span>
-    </div>
-
-    <button class="btn btn-primary full buy-button" data-product="Fresh mangoes" data-price="3500">
-      Contact seller
-    </button>
-  </div>
-</article>
-        <article class="product-card" data-category="Cash crops" data-search="ginger cash crops ghana">
-  <div class="product-image ginger">
-    <img src="images/dean-david--vN_tvbzWJw-unsplash.jpg" alt="Fresh ginger">
-    <small>CASH CROPS</small>
-  </div>
-
-  <div class="product-info">
-    <div class="product-title">
-      <h3>Fresh ginger</h3>
-      <span class="verified">✓ Verified</span>
-    </div>
-
-    <p class="seller">Adusei Agro · Ghana</p>
-
-    <div class="price-row">
-      <strong>₵2,400 <small>/ 100kg</small></strong>
-      <span>In stock</span>
-    </div>
-
-    <button class="btn btn-primary full buy-button" data-product="Fresh ginger" data-price="2400">
-      Contact seller
-    </button>
-  </div>
-</article>
-        <article class="product-card" data-category="Cash crops" data-search="dates cash crops ghana">
-  <div class="product-image dates">
-    <img src="images/dates (1).jpg" alt="Dried dates">
-    <small>CASH CROPS</small>
-  </div>
-
-  <div class="product-info">
-    <div class="product-title">
-      <h3>Dried dates</h3>
-      <span class="verified">✓ Verified</span>
-    </div>
-
-    <p class="seller">Adusei Agro · Ghana</p>
-
-    <div class="price-row">
-      <strong>₵2,400 <small>/ 100kg</small></strong>
-      <span>In stock</span>
-    </div>
-
-    <button class="btn btn-primary full buy-button" data-product="Dried dates" data-price="2400">
-      Contact seller
-    </button>
-  </div>
-</article>
-         <article class="product-card" data-category="Cash crops" data-search="cocoa beans cash crops ghana">
-          <div class="product-image cocoa"><span>🍫</span><small>CASH CROPS</small></div>
-          <div class="product-info"><div class="product-title"><h3>Dried cocoa beans</h3><span class="verified">✓ Verified</span></div><p class="seller">Adusei Agro · Ghana</p><div class="price-row"><strong>₵2,400 <small>/ 100kg</small></strong><span>In stock</span></div><button class="btn btn-primary full buy-button" data-product="Dried cocoa beans" data-price="2400">Contact seller</button></div>
+        <article class="product-card" data-category="Grains" data-search="brown rice grains nigeria">
+          <div class="product-image rice">
+            <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=800&q=80" alt="Premium brown rice">
+            <small>GRAINS</small>
+          </div>
+          <div class="product-info">
+            <div class="product-title"><h3>Premium brown rice</h3><span class="verified">✓ Verified</span></div>
+            <p class="seller">Chika Farms · Nigeria</p>
+            <div class="price-row"><strong>₦48,000 <small>/ 50kg</small></strong><span>In stock</span></div>
+            <button class="btn btn-primary full buy-button" data-product="Premium brown rice" data-price="48000">Contact seller</button>
+          </div>
         </article>
-         <article class="product-card" data-category="Cash crops" data-search="cocoa beans cash crops ghana">
-          <div class="product-image cocoa"><span>🍫</span><small>CASH CROPS</small></div>
-          <div class="product-info"><div class="product-title"><h3>Dried cocoa beans</h3><span class="verified">✓ Verified</span></div><p class="seller">Adusei Agro · Ghana</p><div class="price-row"><strong>₵2,400 <small>/ 100kg</small></strong><span>In stock</span></div><button class="btn btn-primary full buy-button" data-product="Dried cocoa beans" data-price="2400">Contact seller</button></div>
-        </article>
-         <article class="product-card" data-category="Cash crops" data-search="cocoa beans cash crops ghana">
-          <div class="product-image cocoa"><span>🍫</span><small>CASH CROPS</small></div>
-          <div class="product-info"><div class="product-title"><h3>Dried cocoa beans</h3><span class="verified">✓ Verified</span></div><p class="seller">Adusei Agro · Ghana</p><div class="price-row"><strong>₵2,400 <small>/ 100kg</small></strong><span>In stock</span></div><button class="btn btn-primary full buy-button" data-product="Dried cocoa beans" data-price="2400">Contact seller</button></div>
-        </article>
-         <article class="product-card" data-category="Cash crops" data-search="almond seed almond nuts cash crops ghana">
-  <div class="product-image almond">
-    <img src="https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=800&q=80" alt="Dried almond seeds">
-    <small>CASH CROPS</small>
-  </div>
 
-  <div class="product-info">
-    <div class="product-title">
-      <h3>Dried almond seeds</h3>
-      <span class="verified">✓ Verified</span>
-    </div>
-
-    <p class="seller">Adusei Agro · Ghana</p>
-
-    <div class="price-row">
-      <strong>₵2,400 <small>/ 100kg</small></strong>
-      <span>In stock</span>
-    </div>
-
-    <button class="btn btn-primary full buy-button" data-product="Dried almond seeds" data-price="2400">
-      Contact seller
-    </button>
-  </div>
-</article>
-        <article class="product-card" data-category="Cash crops" data-search="cashew nut cashew nuts cash crops ghana">
-  <div class="product-image cashew">
-    <img src="images/emma-miller-juOaQQKFFKo-unsplash.jpg" alt="Dried cashew nuts">
-    <small>CASH CROPS</small>
-  </div>
-
-  <div class="product-info">
-    <div class="product-title">
-      <h3>Dried cashew nuts</h3>
-      <span class="verified">✓ Verified</span>
-    </div>
-
-    <p class="seller">Adusei Agro · Ghana</p>
-
-    <div class="price-row">
-      <strong>₵2,400 <small>/ 100kg</small></strong>
-      <span>In stock</span>
-    </div>
-
-    <button class="btn btn-primary full buy-button" data-product="Dried cashew nuts" data-price="2400">
-      Contact seller
-    </button>
-  </div>
-</article>
         <article class="product-card" data-category="Cash crops" data-search="cocoa beans cash crops ghana">
-  <div class="product-image cocoa">
-    <img src="https://images.unsplash.com/photo-1511381939415-e44015466834?w=800&q=80" alt="Dried cocoa beans">
-    <small>CASH CROPS</small>
-  </div>
-  <div class="product-info">
-    <div class="product-title">
-      <h3>Dried cocoa beans</h3>
-      <span class="verified">✓ Verified</span>
-    </div>
-    <p class="seller">Adusei Agro · Ghana</p>
-    <div class="price-row">
-      <strong>₵2,400 <small>/ 100kg</small></strong>
-      <span>In stock</span>
-    </div>
-    <button class="btn btn-primary full buy-button" data-product="Dried cocoa beans" data-price="2400">Contact seller</button>
-  </div>
-</article>
+          <div class="product-image cocoa">
+            <img src="images/coco_beans.jpg" alt="Dried cocoa beans">
+            <small>CASH CROPS</small>
+          </div>
+          <div class="product-info">
+            <div class="product-title"><h3>Dried cocoa beans</h3><span class="verified">✓ Verified</span></div>
+            <p class="seller">Adusei Agro · Ghana</p>
+            <div class="price-row"><strong>₵2,400 <small>/ 100kg</small></strong><span>In stock</span></div>
+            <button class="btn btn-primary full buy-button" data-product="Dried cocoa beans" data-price="2400">Contact seller</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Fruits" data-search="mango mangoes fruits kenya">
+          <div class="product-image mango">
+            <img src="images/jacqueline-brandwayn-McxsrN3WW48-unsplash.jpg" alt="Fresh mangoes">
+            <small>FRUITS</small>
+          </div>
+          <div class="product-info">
+            <div class="product-title"><h3>Fresh mangoes</h3><span class="verified">✓ Verified</span></div>
+            <p class="seller">Sunrise Growers · Kenya</p>
+            <div class="price-row"><strong>KSh 3,500 <small>/ crate</small></strong><span>In stock</span></div>
+            <button class="btn btn-primary full buy-button" data-product="Fresh mangoes" data-price="3500">Contact seller</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Cash crops" data-search="ginger cash crops ghana">
+          <div class="product-image ginger">
+            <img src="images/dean-david--vN_tvbzWJw-unsplash.jpg" alt="Fresh ginger">
+            <small>CASH CROPS</small>
+          </div>
+          <div class="product-info">
+            <div class="product-title"><h3>Fresh ginger</h3><span class="verified">✓ Verified</span></div>
+            <p class="seller">Adusei Agro · Ghana</p>
+            <div class="price-row"><strong>₵2,400 <small>/ 100kg</small></strong><span>In stock</span></div>
+            <button class="btn btn-primary full buy-button" data-product="Fresh ginger" data-price="2400">Contact seller</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Cash crops" data-search="dates cash crops ghana">
+          <div class="product-image dates">
+            <img src="images/dates (1).jpg" alt="Dried dates">
+            <small>CASH CROPS</small>
+          </div>
+          <div class="product-info">
+            <div class="product-title"><h3>Dried dates</h3><span class="verified">✓ Verified</span></div>
+            <p class="seller">Adusei Agro · Ghana</p>
+            <div class="price-row"><strong>₵2,400 <small>/ 100kg</small></strong><span>In stock</span></div>
+            <button class="btn btn-primary full buy-button" data-product="Dried dates" data-price="2400">Contact seller</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Cash crops" data-search="almond seed almond nuts cash crops ghana">
+          <div class="product-image almond">
+            <img src="https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=800&q=80" alt="Dried almond seeds">
+            <small>CASH CROPS</small>
+          </div>
+          <div class="product-info">
+            <div class="product-title"><h3>Dried almond seeds</h3><span class="verified">✓ Verified</span></div>
+            <p class="seller">Adusei Agro · Ghana</p>
+            <div class="price-row"><strong>₵2,400 <small>/ 100kg</small></strong><span>In stock</span></div>
+            <button class="btn btn-primary full buy-button" data-product="Dried almond seeds" data-price="2400">Contact seller</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Cash crops" data-search="cashew nut cashew nuts cash crops ghana">
+          <div class="product-image cashew">
+            <img src="images/emma-miller-juOaQQKFFKo-unsplash.jpg" alt="Dried cashew nuts">
+            <small>CASH CROPS</small>
+          </div>
+          <div class="product-info">
+            <div class="product-title"><h3>Dried cashew nuts</h3><span class="verified">✓ Verified</span></div>
+            <p class="seller">Adusei Agro · Ghana</p>
+            <div class="price-row"><strong>₵2,400 <small>/ 100kg</small></strong><span>In stock</span></div>
+            <button class="btn btn-primary full buy-button" data-product="Dried cashew nuts" data-price="2400">Contact seller</button>
+          </div>
+        </article>
+
         <article class="product-card" data-category="Vegetables" data-search="tomatoes vegetables netherlands">
           <div class="product-image tomato"><span>🍅</span><small>VEGETABLES</small></div>
-          <div class="product-info"><div class="product-title"><h3>Vine tomatoes</h3><span class="verified">✓ Verified</span></div><p class="seller">GreenRow Co-op · Netherlands</p><div class="price-row"><strong>€22 <small>/ 10kg</small></strong><span>In stock</span></div><button class="btn btn-primary full buy-button" data-product="Vine tomatoes" data-price="22">Contact seller</button></div>
+          <div class="product-info">
+            <div class="product-title"><h3>Vine tomatoes</h3><span class="verified">✓ Verified</span></div>
+            <p class="seller">GreenRow Co-op · Netherlands</p>
+            <div class="price-row"><strong>€22 <small>/ 10kg</small></strong><span>In stock</span></div>
+            <button class="btn btn-primary full buy-button" data-product="Vine tomatoes" data-price="22">Contact seller</button>
+          </div>
         </article>
       </div>
       <p class="empty-state" id="emptyState" hidden>No products match your search. Try another term or category.</p>
     </section>
 
     <section class="how-section" id="how-it-works">
-      <div class="section-heading"><div><p class="eyebrow">SIMPLE AND TRANSPARENT</p><h2>Trade in three steps</h2></div></div>
+      <div class="section-heading">
+        <div><p class="eyebrow">SIMPLE AND TRANSPARENT</p><h2>Trade in three steps</h2></div>
+      </div>
       <div class="steps">
         <div class="step"><span>01</span><h3>Discover</h3><p>Browse farm products and review seller information, quantity and terms.</p></div>
         <div class="step"><span>02</span><h3>Discuss</h3><p>Chat with the seller to confirm quality, delivery, price and documentation.</p></div>
@@ -281,29 +197,226 @@
       </div>
     </section>
 
+    <section class="section reviews-section" id="reviews">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">BUYER REVIEWS</p>
+          <h2>Ratings and comments</h2>
+          <p class="muted">See wetin buyers dey talk about farmers and products.</p>
+        </div>
+        <span class="market-tag">⭐ 4.8 average rating</span>
+      </div>
+
+      <div class="review-layout">
+        <form class="review-form" id="reviewForm">
+          <h3>Leave a review</h3>
+          <label>Product / Farmer
+            <input id="reviewProduct" type="text" placeholder="e.g. Premium brown rice, Chika Farms" required>
+          </label>
+          <label>Your rating
+            <select id="reviewRating" required>
+              <option value="5">★★★★★ Excellent</option>
+              <option value="4">★★★★☆ Very good</option>
+              <option value="3">★★★☆☆ Good</option>
+              <option value="2">★★☆☆☆ Fair</option>
+              <option value="1">★☆☆☆☆ Poor</option>
+            </select>
+          </label>
+          <label>Your comment
+            <textarea id="reviewComment" rows="4" placeholder="How was the product, delivery and farmer communication?" required></textarea>
+          </label>
+          <button class="btn btn-primary full" type="submit">Post review</button>
+        </form>
+
+        <div class="review-list" id="reviewList"></div>
+      </div>
+    </section>
+
     <section class="commission-section">
-      <div><p class="eyebrow">CLEAR PLATFORM FEES</p><h2>One simple marketplace fee.</h2><p>KAJIAH’s proposed platform commission is 10% of each completed sale. The fee is calculated transparently before payment.</p></div>
-      <div class="commission-card"><span>Platform commission</span><strong>10%</strong><small>of the sale amount</small><div class="fee-example"><span>Example sale</span><b>₦100,000</b><span>KAJIAH fee: ₦10,000</span><span>Seller amount: ₦90,000*</span></div><small>*Before payment, delivery, tax or other agreed charges.</small></div>
+      <div>
+        <p class="eyebrow">CLEAR PLATFORM FEES</p>
+        <h2>One simple marketplace fee.</h2>
+        <p>KAJIAH’s proposed platform commission is 10% of each completed sale. The fee is calculated transparently before payment.</p>
+      </div>
+      <div class="commission-card">
+        <span>Platform commission</span>
+        <strong>10%</strong>
+        <small>of the sale amount</small>
+        <div class="fee-example">
+          <span>Example sale</span>
+          <b>₦100,000</b>
+          <span>KAJIAH fee: ₦10,000</span>
+          <span>Seller amount: ₦90,000*</span>
+        </div>
+        <small>*Before payment, delivery, tax or other agreed charges.</small>
+      </div>
     </section>
 
     <section class="safety-section" id="safety">
-      <div class="safety-icon">!</div><div><p class="eyebrow">IMPORTANT TRADE SAFETY NOTICE</p><h2>Trade carefully. Verify before you pay.</h2><p>Always confirm the seller’s identity, product quality, quantity, price, delivery terms and required certificates. Request current photos or samples where appropriate. Keep communication and payment records on KAJIAH. Do not share passwords, PINs or one-time passcodes, and do not send money to personal accounts outside the approved checkout. Be cautious of pressure, unusually low prices and requests to bypass the platform.</p><p class="safety-foot">KAJIAH cannot guarantee the quality or delivery of a product solely because it is listed. Inspect goods and agree on written terms before completing a trade.</p></div>
+      <div class="safety-icon">!</div>
+      <div>
+        <p class="eyebrow">IMPORTANT TRADE SAFETY NOTICE</p>
+        <h2>Trade carefully. Verify before you pay.</h2>
+        <p>Always confirm the seller’s identity, product quality, quantity, price, delivery terms and required certificates. Request current photos or samples where appropriate. Keep communication and payment records on KAJIAH. Do not share passwords, PINs or one-time passcodes, and do not send money to personal accounts outside the approved checkout. Be cautious of pressure, unusually low prices and requests to bypass the platform.</p>
+        <p class="safety-foot">KAJIAH cannot guarantee the quality or delivery of a product solely because it is listed. Inspect goods and agree on written terms before completing a trade.</p>
+      </div>
     </section>
   </main>
 
-  <footer><a class="brand" href="#"><span class="brand-mark">K</span> KAJIAH</a><p>Connecting farmers and buyers across the world.</p><small>© 2026 KAJIAH. All rights reserved. · Demo frontend</small></footer>
+  <footer>
+    <a class="brand" href="#"><span class="brand-mark">K</span> KAJIAH</a>
+    <p>Connecting farmers and buyers across the world.</p>
+    <small>© 2026 KAJIAH. All rights reserved. · Demo frontend</small>
+  </footer>
+
+  <div class="kajiah-modal-backdrop" id="intentModal" hidden>
+    <div class="kajiah-modal">
+      <button class="kajiah-modal-close" data-close-modal type="button">×</button>
+      <div class="brand-mark login-logo">K</div>
+      <h2>What do you want to do?</h2>
+      <p>Choose how you wan use KAJIAH today.</p>
+      <button class="intent-option" id="sellIntentBtn" type="button">
+        <span>🌾</span><strong>Sell products</strong>
+        <small>Post farm product and receive buyer messages</small>
+      </button>
+      <button class="intent-option" id="buyIntentBtn" type="button">
+        <span>🛒</span><strong>Buy products</strong>
+        <small>Explore marketplace and chat with farmers</small>
+      </button>
+      <button class="btn btn-outline full" data-close-modal type="button">Continue exploring</button>
+    </div>
+  </div>
+
+  <div class="kajiah-modal-backdrop" id="authModal" hidden>
+    <div class="kajiah-modal">
+      <button class="kajiah-modal-close" data-close-modal type="button">×</button>
+      <div class="brand-mark login-logo">K</div>
+      <h2>Welcome to KAJIAH</h2>
+      <p>Create account to buy, sell and chat with farmers, or login if you don already get account.</p>
+      <a class="btn btn-primary full" href="login.html?mode=signup">Sign up, create account</a>
+      <a class="btn btn-outline full" href="login.html?mode=login">Login</a>
+      <button class="btn btn-outline full" data-close-modal type="button">Cancel, continue exploring</button>
+    </div>
+  </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
   <script src="script.js"></script>
   <script>
-  const farmerChats = JSON.parse(localStorage.getItem("kajiahFarmerChats") || "[]");
-  const unreadCount = farmerChats.length
-    ? farmerChats.reduce((sum, chat) => sum + (chat.unread || 0), 0)
-    : 3;
+    const farmerChats = JSON.parse(localStorage.getItem("kajiahFarmerChats") || "[]");
+    const unreadCount = farmerChats.length ? farmerChats.reduce((sum, chat) => sum + (chat.unread || 0), 0) : 3;
+    const badge = document.getElementById("messageBadge");
+    badge.textContent = unreadCount;
+    badge.hidden = unreadCount === 0;
 
-  const badge = document.getElementById("messageBadge");
-  badge.textContent = unreadCount;
-  badge.hidden = unreadCount === 0;
-</script>
+    const currentUser = JSON.parse(localStorage.getItem("kajiahUser") || "null");
+
+    function openModal(id) { document.getElementById(id).hidden = false; }
+    function closeModals() {
+      document.querySelectorAll(".kajiah-modal-backdrop").forEach((modal) => { modal.hidden = true; });
+    }
+
+    document.querySelectorAll("[data-close-modal]").forEach((button) => {
+      button.addEventListener("click", closeModals);
+    });
+
+    document.querySelectorAll(".kajiah-modal-backdrop").forEach((modal) => {
+      modal.addEventListener("click", (event) => {
+        if (event.target === modal) closeModals();
+      });
+    });
+
+    document.getElementById("authHeaderBtn").addEventListener("click", () => {
+      window.location.href = currentUser ? "profile.html" : "login.html?mode=login";
+    });
+
+    document.getElementById("signupBtn").addEventListener("click", () => {
+      if (currentUser) {
+        window.location.href = "profile.html";
+      } else {
+        openModal("authModal");
+      }
+    });
+
+    document.getElementById("intentBtn").addEventListener("click", () => {
+      openModal("intentModal");
+    });
+
+    document.getElementById("sellIntentBtn").addEventListener("click", () => {
+      window.location.href = currentUser ? "profile.html" : "login.html?mode=signup";
+    });
+
+    document.getElementById("buyIntentBtn").addEventListener("click", () => {
+      closeModals();
+      document.getElementById("marketplace").scrollIntoView({ behavior: "smooth" });
+    });
+
+    document.querySelectorAll(".buy-button").forEach((button) => {
+      button.addEventListener("click", () => {
+        const product = button.dataset.product;
+        const price = button.dataset.price;
+        const card = button.closest(".product-card");
+        const sellerText = card.querySelector(".seller")?.textContent || "Verified farmer";
+        const farmer = sellerText.split("·")[0].trim();
+        const query = new URLSearchParams({
+          product, farmer, unitPrice: price, quantity: 1,
+          signin: currentUser ? "0" : "1"
+        });
+        window.location.href = `chat.html?${query.toString()}`;
+      });
+    });
+
+    document.querySelectorAll(".product-card").forEach((card) => {
+      const info = card.querySelector(".product-info");
+      const priceRow = card.querySelector(".price-row");
+      const rating = document.createElement("p");
+      rating.className = "product-rating";
+      rating.innerHTML = `⭐⭐⭐⭐⭐ <strong>4.8</strong> <span>(24 reviews)</span>`;
+      info.insertBefore(rating, priceRow);
+    });
+
+    const defaultReviews = [
+      { name: "Amina, Lagos", product: "Premium brown rice, Chika Farms", rating: 5, comment: "Rice clean well well, delivery fast. Farmer respond quick for chat." },
+      { name: "Kwame, Accra", product: "Dried cocoa beans, Adusei Agro", rating: 5, comment: "Beans dry properly, quantity complete. Escrow make me feel safe." },
+      { name: "Brian, Nairobi", product: "Fresh mangoes, Sunrise Growers", rating: 4, comment: "Mangoes sweet, few soft ones inside crate but overall good." }
+    ];
+
+    let reviews = JSON.parse(localStorage.getItem("kajiahReviews") || "null") || defaultReviews;
+
+    function stars(rating) { return "★".repeat(rating) + "☆".repeat(5 - rating); }
+
+    function renderReviews() {
+      document.getElementById("reviewList").innerHTML = reviews.map((review) => `
+        <article class="review-card">
+          <div class="review-head">
+            <div class="review-avatar">${review.name.charAt(0).toUpperCase()}</div>
+            <div><strong>${review.name}</strong><small>${review.product}</small></div>
+            <span class="review-stars">${stars(review.rating)}</span>
+          </div>
+          <p>${review.comment}</p>
+        </article>
+      `).join("");
+    }
+
+    renderReviews();
+
+    document.getElementById("reviewForm").addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!currentUser) {
+        alert("Login first before you post review.");
+        window.location.href = "login.html?mode=login";
+        return;
+      }
+      reviews.unshift({
+        name: currentUser.name || "KAJIAH buyer",
+        product: document.getElementById("reviewProduct").value.trim(),
+        rating: Number(document.getElementById("reviewRating").value),
+        comment: document.getElementById("reviewComment").value.trim()
+      });
+      localStorage.setItem("kajiahReviews", JSON.stringify(reviews));
+      renderReviews();
+      event.target.reset();
+    });
+  </script>
 </body>
 </html>

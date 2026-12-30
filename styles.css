@@ -1,518 +1,329 @@
+/* ===== FONTS ===== */
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-:root{--green:#174c37;--green2:#236849;--lime:#d9edb5;--ink:#1c2c23;--muted:#6c796f;--cream:#f7f8f1;--line:#e6eae2;--white:#fff;--shadow:0 18px 50px #183b2812}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.topbar{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#fff}.brand{font:800 21px Manrope,sans-serif;letter-spacing:1.5px;color:var(--green);display:flex;align-items:center;gap:9px}.brand-mark{display:grid;place-items:center;width:32px;height:32px;background:var(--green);color:#fff;border-radius:10px;font-size:18px}.topbar nav{display:flex;gap:34px;color:#526158;font-size:14px}.topbar nav a:hover{color:var(--green)}.header-actions,.hero-actions{display:flex;align-items:center;gap:12px}.btn{border:0;border-radius:9px;padding:12px 19px;font:700 13px "DM Sans";cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-1px);filter:brightness(.97)}.btn-primary{background:var(--green);color:#fff}.btn-outline{background:transparent;border:1px solid #b9c9bd;color:var(--green)}.hero{min-height:520px;padding:70px 10% 55px;background:var(--cream);display:flex;align-items:center;justify-content:space-between;overflow:hidden}.hero-copy{max-width:570px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:2px;color:var(--green2);margin:0 0 14px}.hero h1,.section h2,.how-section h2,.commission-section h2,.safety-section h2{font:800 clamp(34px,4.5vw,56px)/1.12 Manrope,sans-serif;letter-spacing:-2px;margin:0 0 18px}.hero h1 em{color:var(--green2);font-style:normal}.hero-text{font-size:16px;line-height:1.8;color:var(--muted);max-width:470px;margin-bottom:27px}.trust-line{font-size:12px;color:var(--muted);margin-top:28px}.trust-dot{display:inline-block;width:8px;height:8px;background:#7fae53;border-radius:50%;margin-right:8px}.hero-art{position:relative;width:390px;height:350px;flex-shrink:0}.art-circle{position:absolute;width:300px;height:300px;border-radius:50%;background:#e2edcf;right:35px;top:20px}.produce{position:absolute;display:grid;place-items:center;border-radius:28px;background:#fff;box-shadow:var(--shadow);font-size:72px;width:145px;height:145px}.produce-one{top:0;left:25px;transform:rotate(-9deg)}.produce-two{right:0;top:85px;transform:rotate(8deg)}.produce-three{left:80px;bottom:0;transform:rotate(7deg)}.art-label{position:absolute;right:8px;bottom:0;background:var(--green);color:white;border-radius:12px;padding:13px 18px;font-size:12px;line-height:1.6}.search-panel{position:relative;margin:-25px auto 0;max-width:1000px;background:#fff;padding:22px 25px;border-radius:13px;box-shadow:var(--shadow);display:grid;grid-template-columns:1.5fr 1fr auto;gap:18px;align-items:end}.search-field label{display:block;font-size:11px;font-weight:700;color:#526158;margin-bottom:8px}.search-field input,.search-field select{width:100%;padding:13px;border:1px solid var(--line);border-radius:8px;font:14px "DM Sans";outline-color:var(--green2);background:white;color:var(--ink)}.search-button{height:44px}.section{padding:88px 9% 80px}.section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:28px}.section h2,.how-section h2,.commission-section h2,.safety-section h2{font-size:34px;letter-spacing:-1px;margin-bottom:8px}.muted{color:var(--muted);font-size:14px}.market-tag{font-size:12px;color:var(--green);background:#f1f6e9;padding:10px 14px;border-radius:30px}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product-card{border:1px solid var(--line);border-radius:13px;overflow:hidden;transition:.2s;background:#fff}.product-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.product-image{height:165px;display:flex;align-items:center;justify-content:center;position:relative}.product-image span{font-size:70px;filter:drop-shadow(0 8px 5px #0001)}.product-image small{position:absolute;left:13px;top:13px;background:#ffffffd9;padding:6px 8px;border-radius:5px;font-size:9px;letter-spacing:1px;font-weight:800;color:var(--green)}.rice{background:#e9edda}.cocoa{background:#f0e1d1}.mango{background:#f6edc9}.tomato{background:#f1ded6}.product-info{padding:16px}.product-title{display:flex;align-items:center;justify-content:space-between;gap:5px}.product-title h3{font:700 14px Manrope;margin:0}.verified{font-size:9px;color:var(--green2);white-space:nowrap}.seller{font-size:11px;color:var(--muted);margin:8px 0 16px}.price-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}.price-row strong{font-size:15px}.price-row strong small{font-size:10px;color:var(--muted);font-weight:400}.price-row>span{font-size:10px;color:#4c8a4b}.full{width:100%}.how-section{background:#f7f8f1;padding:70px 9%}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;margin-top:35px}.step{border-top:1px solid #cfd9c9;padding-top:20px}.step>span{font:800 12px Manrope;color:#80a36b}.step h3{font:700 18px Manrope;margin:14px 0 8px}.step p,.commission-section p,.safety-section p{font-size:13px;line-height:1.8;color:var(--muted)}.commission-section{padding:75px 10%;display:flex;align-items:center;justify-content:space-between;gap:40px}.commission-section>div:first-child{max-width:500px}.commission-card{width:300px;background:var(--green);color:#fff;padding:25px;border-radius:15px;box-shadow:var(--shadow)}.commission-card>span,.commission-card>small{display:block;color:#d0dfd2;font-size:11px}.commission-card>strong{display:block;font:800 58px Manrope;margin:4px 0}.commission-card>small{line-height:1.6}.fee-example{border-top:1px solid #ffffff35;border-bottom:1px solid #ffffff35;padding:14px 0;margin:16px 0;display:grid;gap:8px;font-size:11px}.fee-example b{font-size:18px}.safety-section{margin:0 9% 75px;padding:28px 32px;background:#fff8e9;border:1px solid #f0e1bf;border-radius:13px;display:flex;gap:22px;align-items:flex-start}.safety-icon{display:grid;place-items:center;flex-shrink:0;width:36px;height:36px;border-radius:50%;background:#f1dba8;color:#684b13;font:800 22px Manrope}.safety-section h2{font-size:25px}.safety-section p{color:#655d4e;margin-bottom:10px}.safety-foot{font-weight:700}footer{background:#f5f7f1;padding:35px 9%;display:flex;align-items:center;gap:25px;flex-wrap:wrap}footer p{font-size:12px;color:var(--muted);margin-right:auto}footer small{font-size:10px;color:#89948b}.empty-state{text-align:center;color:var(--muted);padding:35px}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;background:#203f2d;color:white;padding:12px 18px;border-radius:8px;font-size:12px;transition:.25s;z-index:20;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:900px){.topbar{padding:0 4%}.topbar nav{gap:15px}.hero{padding-left:7%;padding-right:7%}.hero-art{transform:scale(.85);transform-origin:right center;margin-left:-30px}.product-grid{grid-template-columns:repeat(2,1fr)}.search-panel{margin-left:4%;margin-right:4%}.section{padding-left:6%;padding-right:6%}}
-@media(max-width:650px){.topbar{height:auto;min-height:70px;flex-wrap:wrap;padding:14px 5%;gap:12px}.topbar nav{order:3;width:100%;justify-content:space-between;font-size:12px}.header-actions .btn{padding:10px}.hero{display:block;padding:55px 7% 35px}.hero-art{margin:20px auto 0;transform:scale(.8);transform-origin:top center;height:290px;width:340px;max-width:100%}.search-panel{grid-template-columns:1fr;margin-top:-5px}.section{padding-top:55px;padding-bottom:55px}.section-heading{display:block}.market-tag{display:inline-block;margin-top:10px}.product-grid{gap:10px}.product-image{height:120px}.product-image span{font-size:55px}.product-info{padding:11px}.product-title{display:block}.verified{display:inline-block;margin-top:5px}.product-title h3{font-size:12px}.price-row{align-items:flex-start;gap:5px;flex-direction:column}.steps{grid-template-columns:1fr;gap:20px}.commission-section{padding:55px 7%;display:block}.commission-card{margin-top:25px;width:100%}.safety-section{margin:0 5% 50px;padding:22px 17px;gap:13px}.safety-section h2{font-size:21px}footer{padding:30px 6%;gap:12px}footer p{width:100%;order:2}}
-.product-image img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  display:block;
-}
-.produce{
-  overflow:hidden;
-  padding:0;
-}
 
-.produce img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  display:block;
-}
+/* ===== ALL PAGES: colors, body, buttons ===== */
+:root{--green:#174c37;--green2:#236849;--lime:#d9edb5;--ink:#1c2c23;--muted:#6c796f;--cream:#f7f8f1;--line:#e6eae2;--white:#fff;--shadow:0 18px 50px #183b2812}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}
+.btn{border:0;border-radius:9px;padding:12px 19px;font:700 13px "DM Sans";cursor:pointer;transition:.2s;display:inline-flex;align-items:center;justify-content:center}
+.btn:hover{transform:translateY(-1px)}
+/* Explore products + Sign up: same color */
+.btn-primary,.btn-signup{background:var(--green);color:#fff;border:1px solid var(--green)}
+.btn-outline{background:#fff;border:1px solid #b9c9bd;color:var(--green)}
+.full{width:100%}
+
+/* ===== HEADER ALL PAGES: logo, menu, bell, Profile button ===== */
+.topbar{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#fff}
+.brand{font:800 21px Manrope,sans-serif;letter-spacing:1.5px;color:var(--green);display:flex;align-items:center;gap:9px}
+.brand-mark{display:grid;place-items:center;width:32px;height:32px;background:var(--green);color:#fff;border-radius:10px;font-size:18px}
+.topbar nav{display:flex;gap:34px;color:#526158;font-size:14px}.topbar nav a:hover{color:var(--green)}
+.header-actions{display:flex;align-items:center;gap:12px}
+.message-icon-btn{position:relative;width:44px;height:44px;border:1px solid #dfe6da;border-radius:12px;display:grid;place-items:center;background:#fff;font-size:21px;flex-shrink:0}
+.message-badge{position:absolute;top:-7px;right:-7px;min-width:20px;height:20px;padding:0 5px;border-radius:20px;background:#d92d20;color:#fff;display:grid;place-items:center;font-size:11px;font-weight:800;border:2px solid #fff}
+.message-badge[hidden]{display:none}
+
+/* ===== HOMEPAGE HERO: headline, Explore/Sign up/I’m a farmer, fruit images ===== */
+.hero{min-height:520px;padding:70px 10% 55px;background:var(--cream);display:flex;align-items:center;justify-content:space-between;overflow:hidden}
+.hero-copy{max-width:570px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:2px;color:var(--green2);margin:0 0 14px}
+.hero h1,.section h2,.how-section h2,.commission-section h2,.safety-section h2{font:800 clamp(34px,4.5vw,56px)/1.12 Manrope,sans-serif;letter-spacing:-2px;margin:0 0 18px}
+.hero h1 em{color:var(--green2);font-style:normal}
+.hero-text{font-size:16px;line-height:1.8;color:var(--muted);max-width:470px;margin-bottom:27px}
+.hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.trust-line{font-size:12px;color:var(--muted);margin-top:28px}
+.trust-dot{display:inline-block;width:8px;height:8px;background:#7fae53;border-radius:50%;margin-right:8px}
+.hero-art{position:relative;width:390px;height:350px;flex-shrink:0}
+.art-circle{position:absolute;width:300px;height:300px;border-radius:50%;background:#e2edcf;right:35px;top:20px}
+.produce{position:absolute;display:grid;place-items:center;border-radius:28px;background:#fff;box-shadow:var(--shadow);font-size:72px;width:145px;height:145px;overflow:hidden;padding:0}
+.produce img,.product-image img{width:100%;height:100%;object-fit:cover;display:block}
+.produce-one{top:0;left:25px;transform:rotate(-9deg)}
+.produce-two{right:0;top:85px;transform:rotate(8deg)}
+.produce-three{left:80px;bottom:0;transform:rotate(7deg)}
+.art-label{position:absolute;right:8px;bottom:0;background:var(--green);color:#fff;border-radius:12px;padding:13px 18px;font-size:12px;line-height:1.6}
+
+/* ===== HOMEPAGE SEARCH: search input, category, Find products ===== */
+.search-panel{position:relative;margin:-25px auto 0;max-width:1000px;background:#fff;padding:22px 25px;border-radius:13px;box-shadow:var(--shadow);display:grid;grid-template-columns:1.5fr 1fr auto;gap:18px;align-items:end}
+.search-field label{display:block;font-size:11px;font-weight:700;color:#526158;margin-bottom:8px}
+.search-field input,.search-field select{width:100%;padding:13px;border:1px solid var(--line);border-radius:8px;font:14px "DM Sans";outline-color:var(--green2);background:#fff;color:var(--ink)}
+.search-button{height:44px}
+
+/* ===== MARKETPLACE PRODUCTS: product cards, price, rating, Contact seller ===== */
+.section{padding:88px 9% 80px}
+.section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:28px}
+.section h2,.how-section h2,.commission-section h2,.safety-section h2{font-size:34px;letter-spacing:-1px;margin-bottom:8px}
+.muted{color:var(--muted);font-size:14px}
+.market-tag{font-size:12px;color:var(--green);background:#f1f6e9;padding:10px 14px;border-radius:30px}
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.product-card{border:1px solid var(--line);border-radius:13px;overflow:hidden;transition:.2s;background:#fff}
+.product-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.product-image{height:165px;display:flex;align-items:center;justify-content:center;position:relative}
+.product-image span{font-size:70px;filter:drop-shadow(0 8px 5px #0001)}
+.product-image small{position:absolute;left:13px;top:13px;background:#ffffffd9;padding:6px 8px;border-radius:5px;font-size:9px;letter-spacing:1px;font-weight:800;color:var(--green)}
+.rice{background:#e9edda}.cocoa{background:#f0e1d1}.mango{background:#f6edc9}.tomato{background:#f1ded6}
+.product-info{padding:16px}
+.product-title{display:flex;align-items:center;justify-content:space-between;gap:5px}
+.product-title h3{font:700 14px Manrope;margin:0}
+.verified{font-size:9px;color:var(--green2);white-space:nowrap}
+.seller{font-size:11px;color:var(--muted);margin:8px 0 10px}
+.product-rating{margin:6px 0 10px;color:#f59e0b;font-size:13px}
+.product-rating strong{color:#174c37}.product-rating span{color:#6c796f}
+.price-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}
+.price-row strong{font-size:15px}.price-row strong small{font-size:10px;color:var(--muted);font-weight:400}
+.price-row>span{font-size:10px;color:#4c8a4b}
+.empty-state{text-align:center;color:var(--muted);padding:35px}
+
+/* ===== HOMEPAGE HOW IT WORKS: Discover, Discuss, Pay securely ===== */
+.how-section{background:#f7f8f1;padding:70px 9%}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;margin-top:35px}
+.step{border-top:1px solid #cfd9c9;padding-top:20px}
+.step>span{font:800 12px Manrope;color:#80a36b}
+.step h3{font:700 18px Manrope;margin:14px 0 8px}
+.step p,.commission-section p,.safety-section p{font-size:13px;line-height:1.8;color:var(--muted)}
+
+/* ===== REVIEWS: rating form, stars, buyer comments ===== */
+.review-layout{display:grid;grid-template-columns:360px 1fr;gap:24px;align-items:start}
+.review-form,.review-card{background:#fff;border:1px solid #e6eae2;border-radius:18px;padding:22px;box-shadow:0 10px 30px #183b2812}
+.review-form h3{font:800 20px Manrope,sans-serif;color:#174c37;margin:0 0 8px}
+.review-form label{display:block;font-weight:700;font-size:13px;color:#526158;margin:14px 0}
+.review-form input,.review-form select,.review-form textarea{width:100%;margin-top:7px;padding:13px;border:1px solid #dfe6da;border-radius:10px;font:14px "DM Sans",sans-serif}
+.review-list{display:grid;gap:16px}
+.review-head{display:flex;align-items:center;gap:12px}
+.review-head small{display:block;color:#6c796f;margin-top:3px}
+.review-avatar{width:44px;height:44px;border-radius:50%;background:#dcfce7;color:#166534;display:grid;place-items:center;font-weight:900;flex-shrink:0}
+.review-stars{margin-left:auto;color:#f59e0b;letter-spacing:2px;white-space:nowrap}
+.review-card p{color:#526158;line-height:1.7;font-size:14px}
+
+/* ===== COMMISSION: 10% fee green card ===== */
+.commission-section{padding:75px 10%;display:flex;align-items:center;justify-content:space-between;gap:40px}
+.commission-section>div:first-child{max-width:500px}
+.commission-card{width:300px;background:var(--green);color:#fff;padding:25px;border-radius:15px;box-shadow:var(--shadow)}
+.commission-card>span,.commission-card>small{display:block;color:#d0dfd2;font-size:11px}
+.commission-card>strong{display:block;font:800 58px Manrope;margin:4px 0}
+.commission-card>small{line-height:1.6}
+.fee-example{border-top:1px solid #ffffff35;border-bottom:1px solid #ffffff35;padding:14px 0;margin:16px 0;display:grid;gap:8px;font-size:11px}
+.fee-example b{font-size:18px}
+
+/* ===== TRADE SAFETY: yellow warning box ===== */
+.safety-section{margin:0 9% 75px;padding:28px 32px;background:#fff8e9;border:1px solid #f0e1bf;border-radius:13px;display:flex;gap:22px;align-items:flex-start}
+.safety-icon{display:grid;place-items:center;flex-shrink:0;width:36px;height:36px;border-radius:50%;background:#f1dba8;color:#684b13;font:800 22px Manrope}
+.safety-section h2{font-size:25px}.safety-section p{color:#655d4e;margin-bottom:10px}.safety-foot{font-weight:700}
+
+/* ===== FOOTER ===== */
+footer{background:#f5f7f1;padding:35px 9%;display:flex;align-items:center;gap:25px;flex-wrap:wrap}
+footer p{font-size:12px;color:var(--muted);margin-right:auto}
+footer small{font-size:10px;color:#89948b}
+
+/* ===== TOAST MESSAGE: small black message for bottom ===== */
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;background:#203f2d;color:#fff;padding:12px 18px;border-radius:8px;font-size:12px;transition:.25s;z-index:100;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== POP-UPS: Sign up/Login, I’m a farmer, chat login ===== */
+.kajiah-modal-backdrop,.fintech-modal-backdrop{position:fixed;inset:0;background:#10251bd9;z-index:90;display:grid;place-items:center;padding:18px}
+.kajiah-modal-backdrop[hidden],.fintech-modal-backdrop[hidden]{display:none}
+.kajiah-modal,.fintech-modal{width:min(440px,100%);background:#fff;border-radius:22px;padding:28px;position:relative;display:grid;gap:14px;text-align:center;box-shadow:0 24px 60px #0005}
+.kajiah-modal h2{font:800 26px Manrope,sans-serif;color:#174c37;margin:0}
+.kajiah-modal p{color:#6c796f;line-height:1.7;margin:0;font-size:14px}
+.kajiah-modal-close,.fintech-close{position:absolute;right:16px;top:14px;width:36px;height:36px;border:0;border-radius:50%;background:#f1f6e9;font-size:22px;cursor:pointer}
+/* Sell products / Buy products options inside I’m a farmer pop-up */
+.intent-option{display:grid;gap:5px;text-align:left;background:#f7f8f1;border:1px solid #dfe6da;border-radius:16px;padding:18px;cursor:pointer}
+.intent-option:hover{border-color:#236849;background:#f1f6e9}
+.intent-option span{font-size:28px}.intent-option strong{color:#174c37;font-size:17px}.intent-option small{color:#6c796f;line-height:1.5}
+
+/* ===== PAYMENT PAGE: order summary, escrow, delivery warning ===== */
 .payment-page{padding:70px 7%;background:#f7f8f1;min-height:80vh}
 .payment-card{max-width:640px;margin:auto;background:#fff;border:1px solid #e6eae2;border-radius:16px;padding:34px;box-shadow:0 18px 50px #183b2812}
 .payment-card h1{font:800 34px Manrope,sans-serif;letter-spacing:-1px;margin:0 0 10px;color:#174c37}
 .order-box{background:#f5f7f1;border-radius:12px;padding:18px;margin:24px 0;display:grid;gap:13px}
 .order-box div{display:flex;justify-content:space-between;gap:20px;font-size:14px}
-.order-box span{color:#6c796f}
-.total-row{border-top:1px solid #dfe6da;padding-top:13px;font-size:16px}
+.order-box span{color:#6c796f}.total-row{border-top:1px solid #dfe6da;padding-top:13px;font-size:16px}
 #paymentForm{display:grid;gap:15px}
 #paymentForm label{display:grid;gap:7px;font-size:13px;font-weight:700;color:#526158}
-#paymentForm input,#paymentForm select{padding:13px;border:1px solid #e6eae2;border-radius:8px;font:14px "DM Sans",sans-serif}
+#paymentForm input,#paymentForm select{width:100%;padding:13px;border:1px solid #dfe6da;border-radius:9px;font:14px "DM Sans",sans-serif;background:#fff}
 .payment-note{font-size:12px;color:#6c796f;text-align:center;margin:0}
-@media(max-width:650px){.payment-page{padding:35px 5%}.payment-card{padding:24px 18px}}
-.chat-header{
-  display:flex;
-  align-items:center;
-  gap:14px;
-}
-
-.chat-farmer-info{
-  flex:1;
-}
-
-.pay-now-btn{
-  margin-left:auto;
-  text-decoration:none;
-  white-space:nowrap;
-}
-.bank-card{
-  background:linear-gradient(135deg,#174c37,#236849 55%,#7fae53);
-  color:#fff;
-  border-radius:18px;
-  padding:24px;
-  margin:24px 0;
-  box-shadow:0 18px 40px #174c3733;
-  min-height:190px;
-  display:flex;
-  flex-direction:column;
-  justify-content:space-between;
-}
-.bank-card-top,.bank-card-bottom{
-  display:flex;
-  justify-content:space-between;
-  align-items:flex-end;
-  gap:20px;
-}
-.bank-card-top{
-  font:800 15px Manrope,sans-serif;
-  letter-spacing:2px;
-}
-.card-brand{
-  background:#ffffff22;
-  padding:6px 10px;
-  border-radius:20px;
-  font-size:11px;
-}
-.card-chip{
-  width:46px;
-  height:34px;
-  border-radius:7px;
-  background:linear-gradient(135deg,#f3d27a,#c99b2f);
-}
-.card-number{
-  font:700 clamp(19px,4vw,27px) Manrope,sans-serif;
-  letter-spacing:2px;
-}
-.bank-card-bottom small{
-  display:block;
-  color:#d9edb5;
-  font-size:10px;
-  text-transform:uppercase;
-  letter-spacing:1px;
-  margin-bottom:4px;
-}
-.bank-card-bottom strong{
-  font-size:14px;
-  text-transform:uppercase;
-}
-.card-row{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:15px;
-}
 .escrow-box{background:#f1f6e9;border:1px solid #cfe3bd;border-radius:12px;padding:16px;margin:0 0 24px}
-.escrow-box strong{color:#174c37}
-.escrow-box p{margin:7px 0 0;color:#526158;font-size:13px;line-height:1.6}
+.escrow-box strong{color:#174c37}.escrow-box p{margin:7px 0 0;color:#526158;font-size:13px;line-height:1.6}
 .delivery-warning{background:#fff8e9;border:1px solid #f0e1bf;color:#655d4e;border-radius:9px;padding:12px;font-size:13px;line-height:1.6;margin:0}
 #payButton:disabled{opacity:.55;cursor:not-allowed}
-.fintech-showcase{
-  display:grid;
-  grid-template-columns:230px 1fr;
-  gap:28px;
-  align-items:center;
-  background:#f7f8f1;
-  border:1px solid #e6eae2;
-  border-radius:18px;
-  padding:24px;
-  margin:24px 0;
+
+/* ===== LOGIN + SIGN UP PAGE ===== */
+.login-card{text-align:center;max-width:520px}
+.login-logo{width:58px;height:58px;border-radius:17px;font-size:28px;margin:0 auto 18px}
+.login-tabs,.auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:#f1f6e9;padding:6px;border-radius:12px;margin-top:22px}
+.login-tab{border:0;background:transparent;padding:12px;border-radius:9px;font-weight:800;color:#526158;cursor:pointer}
+.login-tab.active{background:#174c37;color:#fff}
+.auth-switch{text-align:center;font-size:13px;color:#6c796f;margin:2px 0}
+.auth-switch button{border:0;background:transparent;color:#174c37;font-weight:800;cursor:pointer;padding:0}
+
+/* ===== SELL / POST PRODUCT + GENERAL FORMS ===== */
+.kajiah-form{display:grid;gap:15px;margin-top:24px}
+.kajiah-form label{display:grid;gap:7px;font-size:13px;font-weight:700;color:#526158;text-align:left}
+.kajiah-form input,.kajiah-form select,.kajiah-form textarea{width:100%;padding:13px;border:1px solid #dfe6da;border-radius:9px;font:14px "DM Sans",sans-serif;background:#fff}
+.kajiah-form label[hidden]{display:none}
+.form-row,.card-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.photo-preview{width:100%;height:230px;object-fit:cover;border-radius:14px}
+
+/* ===== PROFILE PAGE: avatar, name, Post product button ===== */
+.profile-head{display:flex;align-items:center;gap:16px;text-align:left}
+.profile-avatar{width:68px;height:68px;border-radius:50%;background:#174c37;color:#fff;display:grid;place-items:center;font:800 28px Manrope,sans-serif;flex-shrink:0}
+.profile-head h1{margin:0}.profile-head p{margin:5px 0 0;color:#6c796f}
+.profile-actions{display:grid;gap:12px;margin-top:24px}.profile-actions .btn{text-align:center}
+
+/* ===== CHAT PAGE HEADER + PAY WITH KAJIAH BUTTON ===== */
+.chat-header{display:flex;align-items:center;gap:14px}.chat-farmer-info{flex:1}
+.pay-now-btn{margin-left:auto;white-space:nowrap}
+
+/* ===== PAYMENT CARD DESIGN: green bank card ===== */
+.bank-card{background:linear-gradient(135deg,#174c37,#236849 55%,#7fae53);color:#fff;border-radius:18px;padding:24px;margin:24px 0;box-shadow:0 18px 40px #174c3733;min-height:190px;display:flex;flex-direction:column;justify-content:space-between}
+.bank-card-top,.bank-card-bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.bank-card-top{font:800 15px Manrope,sans-serif;letter-spacing:2px}
+.card-brand{background:#ffffff22;padding:6px 10px;border-radius:20px;font-size:11px}
+.card-chip{width:46px;height:34px;border-radius:7px;background:linear-gradient(135deg,#f3d27a,#c99b2f)}
+.card-number{font:700 clamp(19px,4vw,27px) Manrope,sans-serif;letter-spacing:2px}
+.bank-card-bottom small{display:block;color:#d9edb5;font-size:10px;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+.bank-card-bottom strong{font-size:14px;text-transform:uppercase}
+
+/* ===== FINTECH SHOWCASE: phone mockup for payment page ===== */
+.fintech-showcase{display:grid;grid-template-columns:230px 1fr;gap:28px;align-items:center;background:#f7f8f1;border:1px solid #e6eae2;border-radius:18px;padding:24px;margin:24px 0}
+.phone-mockup{width:220px;min-height:430px;margin:auto;background:#10251b;border:8px solid #10251b;border-radius:34px;overflow:hidden;box-shadow:0 24px 50px #174c3733;color:#fff;padding:18px;position:relative}
+.phone-notch{width:78px;height:20px;background:#10251b;border-radius:0 0 14px 14px;position:absolute;top:0;left:50%;transform:translateX(-50%)}
+.app-header{display:flex;justify-content:space-between;align-items:center;margin:18px 0;font:800 15px Manrope,sans-serif;letter-spacing:1px}
+.app-header small{background:#d9edb5;color:#174c37;padding:5px 8px;border-radius:20px;font-size:9px}
+.app-balance{background:linear-gradient(135deg,#236849,#7fae53);border-radius:18px;padding:18px}
+.app-balance small,.app-balance span{display:block;color:#e6f3d8;font-size:11px}
+.app-balance strong{display:block;font:800 28px Manrope,sans-serif;margin:6px 0}
+.app-actions{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0;text-align:center}
+.app-actions div{background:#ffffff14;border-radius:13px;padding:11px 4px}
+.app-actions b{display:block;font-size:17px;margin-bottom:5px}.app-actions small{font-size:9px;color:#d9edb5}
+.app-transaction{display:flex;justify-content:space-between;gap:12px;background:#ffffff10;border-radius:13px;padding:13px;margin-bottom:10px;font-size:12px}
+.app-transaction small{display:block;color:#b9c9bd;margin-top:3px;font-size:10px}
+.app-pay-button{width:100%;border:0;border-radius:12px;padding:14px;background:#d9edb5;color:#174c37;font-weight:800;margin-top:8px}
+.fintech-text h2{font:800 28px/1.2 Manrope,sans-serif;letter-spacing:-1px;color:#174c37;margin:0 0 12px}
+.fintech-text p{color:#6c796f;line-height:1.7;font-size:14px}
+.fintech-text ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:9px;font-size:13px;font-weight:700;color:#236849}
+
+/* ===== PAYMENT METHODS: Paystack, Flutterwave, OPay, PalmPay, Moniepoint ===== */
+.payment-methods{display:grid;gap:10px}.payment-methods-title{font-size:13px;font-weight:800;color:#174c37;margin:4px 0}
+.method-card{display:flex!important;align-items:center;gap:12px;border:1px solid #e6eae2;border-radius:13px;padding:13px;cursor:pointer;background:#fff}
+.method-card:has(input:checked){border-color:#236849;background:#f1f6e9}
+.method-card input{accent-color:#174c37}.method-card small{display:block;color:#6c796f;font-weight:400;margin-top:2px}
+.method-logo{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:#fff;font:800 18px Manrope,sans-serif;flex-shrink:0}
+.paystack-logo{background:#00c3f7}.flutterwave-logo{background:#f5a623}.opay-logo{background:#1dcf9f}.palmpay-logo{background:#6c3df4}.moniepoint-logo{background:#0357ee}.card-logo{background:#174c37}
+.provider-box,.selected-fintech{background:#f1f6e9;border:1px solid #cfe3bd;border-radius:12px;padding:15px;color:#174c37}
+.provider-box p{margin:6px 0 0;color:#6c796f;font-size:13px;line-height:1.6}
+.fintech-dropdown-label{display:grid;gap:7px;font-size:13px;font-weight:800;color:#174c37}
+#fintechDropdown{width:100%;padding:14px;border:1px solid #cfe3bd;border-radius:12px;background:#f1f6e9;color:#174c37;font:700 15px "DM Sans",sans-serif;cursor:pointer}
+
+/* ===== FINTECH POP-UP: wallet/card payment form ===== */
+#walletFields,#cardFields,#gatewayFields{display:grid;gap:15px;text-align:left}
+#walletFields[hidden],#cardFields[hidden],#gatewayFields[hidden]{display:none}
+#walletFields{background:#f1f6e9;border:1px solid #cfe3bd;border-radius:13px;padding:16px}
+.fintech-modal label,#walletFields label{display:grid;gap:7px;font-size:13px;font-weight:700;color:#526158}
+.fintech-modal input,#walletFields input{padding:13px;border:1px solid #dfe6da;border-radius:9px;font:14px "DM Sans",sans-serif;background:#fff}
+#walletAmount,#cardAmount,#gatewayAmount{font-weight:800;color:#174c37;background:#e6f3d8}
+.wallet-note{margin:0;font-size:12px;line-height:1.6;color:#526158}
+.fintech-modal-head{display:flex;gap:14px;align-items:center;padding-right:42px;text-align:left}
+.fintech-modal-head h2{font:800 23px Manrope,sans-serif;color:#174c37;margin:0}
+.fintech-modal-head p{margin:5px 0 0;color:#6c796f;font-size:13px;line-height:1.6}
+
+/* ===== REDIRECT / PROCESSING SCREEN ===== */
+.redirect-screen{position:fixed;inset:0;background:#10251b;z-index:110;display:grid;place-items:center;padding:20px}
+.redirect-screen[hidden]{display:none}
+.redirect-card{width:min(420px,100%);background:#fff;border-radius:22px;padding:34px 26px;text-align:center;display:grid;gap:14px;justify-items:center;box-shadow:0 24px 60px #0005}
+.redirect-logo{width:64px;height:64px;border-radius:18px;font-size:28px}
+.redirect-card h2{font:800 26px Manrope,sans-serif;color:#174c37;margin:0}
+.redirect-card p{color:#6c796f;line-height:1.7;margin:0;font-size:14px}
+.redirect-card strong{font:800 24px Manrope,sans-serif;color:#174c37}.redirect-card small{color:#6c796f}
+.redirect-spinner{width:42px;height:42px;border-radius:50%;border:5px solid #d9edb5;border-top-color:#174c37;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ===== SUCCESS PAGE ===== */
+.success-card{text-align:center}.success-card .order-box{text-align:left}
+.success-icon{width:72px;height:72px;border-radius:50%;background:#174c37;color:#fff;display:grid;place-items:center;font-size:36px;font-weight:800;margin:0 auto 20px}
+.success-card .btn,.tracking-card .btn{margin-top:12px}
+
+/* ===== TRACKING PAGE: delivery code, timeline, confirm delivery ===== */
+.delivery-code-box{background:#174c37;color:#fff;border-radius:16px;padding:20px;text-align:center;margin:20px 0}
+.delivery-code-box span{font-size:12px;color:#d9edb5;font-weight:700}
+.delivery-code-box strong{display:block;font:800 38px Manrope,sans-serif;letter-spacing:8px;margin:8px 0}
+.delivery-code-box p{margin:0;color:#e6f3d8;font-size:13px;line-height:1.6}
+.tracking-timeline{display:grid;margin:24px 0}
+.tracking-step{display:flex;gap:14px;position:relative;padding:0 0 26px;color:#8a968d}
+.tracking-step::before{content:"";position:absolute;left:17px;top:38px;bottom:0;width:2px;background:#dfe6da}
+.tracking-step:last-child{padding-bottom:0}.tracking-step:last-child::before{display:none}
+.tracking-dot{width:36px;height:36px;border-radius:50%;flex:0 0 36px;display:grid;place-items:center;background:#eef2ea;font-weight:800;z-index:1}
+.tracking-step strong{display:block;color:#526158;font-size:15px}.tracking-step small{display:block;margin-top:4px;line-height:1.5}
+.tracking-step.active{color:#174c37}.tracking-step.active .tracking-dot{background:#d9edb5;color:#174c37}.tracking-step.active strong{color:#174c37}
+.tracking-step.done{color:#236849}.tracking-step.done .tracking-dot{background:#174c37;color:#fff}.tracking-step.done::before{background:#174c37}
+.tracking-status{background:#f1f6e9;border:1px solid #cfe3bd;color:#174c37;border-radius:10px;padding:13px;font-weight:800;font-size:14px}
+.confirm-delivery-box{display:grid;gap:12px;background:#f7f8f1;border:1px solid #e6eae2;border-radius:14px;padding:16px;margin-top:14px}
+.confirm-delivery-box[hidden]{display:none!important}
+.confirm-delivery-box label{display:grid;gap:7px;font-size:13px;font-weight:700;color:#526158}
+.confirm-delivery-box input{padding:13px;border:1px solid #dfe6da;border-radius:9px;font:16px "DM Sans",sans-serif;text-align:center;letter-spacing:4px}
+.tracking-card .btn{display:flex;align-items:center;justify-content:center;width:100%;text-align:center}
+.tracking-card .btn-outline{background:#fff;border:1px solid #cfe3bd;color:#174c37;padding:14px 18px;border-radius:10px;font-weight:800}
+.tracking-card .payment-note{margin-top:16px}
+
+/* ===== TABLET RESPONSIVE ===== */
+@media(max-width:900px){
+  .topbar{padding:0 4%}.topbar nav{gap:15px}
+  .hero{padding-left:7%;padding-right:7%}
+  .hero-art{transform:scale(.85);transform-origin:right center;margin-left:-30px}
+  .product-grid{grid-template-columns:repeat(2,1fr)}
+  .search-panel{margin-left:4%;margin-right:4%}
+  .section{padding-left:6%;padding-right:6%}
+  .review-layout{grid-template-columns:1fr}
 }
-.phone-mockup{
-  width:220px;
-  min-height:430px;
-  margin:auto;
-  background:#10251b;
-  border:8px solid #10251b;
-  border-radius:34px;
-  overflow:hidden;
-  box-shadow:0 24px 50px #174c3733;
-  color:#fff;
-  padding:18px;
-  position:relative;
-}
-.phone-notch{
-  width:78px;
-  height:20px;
-  background:#10251b;
-  border-radius:0 0 14px 14px;
-  position:absolute;
-  top:0;
-  left:50%;
-  transform:translateX(-50%);
-}
-.app-header{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  margin:18px 0;
-  font:800 15px Manrope,sans-serif;
-  letter-spacing:1px;
-}
-.app-header small{
-  background:#d9edb5;
-  color:#174c37;
-  padding:5px 8px;
-  border-radius:20px;
-  font-size:9px;
-  letter-spacing:0;
-}
-.app-balance{
-  background:linear-gradient(135deg,#236849,#7fae53);
-  border-radius:18px;
-  padding:18px;
-}
-.app-balance small,.app-balance span{
-  display:block;
-  color:#e6f3d8;
-  font-size:11px;
-}
-.app-balance strong{
-  display:block;
-  font:800 28px Manrope,sans-serif;
-  margin:6px 0;
-}
-.app-actions{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:8px;
-  margin:18px 0;
-  text-align:center;
-}
-.app-actions div{
-  background:#ffffff14;
-  border-radius:13px;
-  padding:11px 4px;
-}
-.app-actions b{
-  display:block;
-  font-size:17px;
-  margin-bottom:5px;
-}
-.app-actions small{
-  font-size:9px;
-  color:#d9edb5;
-}
-.app-transaction{
-  display:flex;
-  justify-content:space-between;
-  gap:12px;
-  background:#ffffff10;
-  border-radius:13px;
-  padding:13px;
-  margin-bottom:10px;
-  font-size:12px;
-}
-.app-transaction small{
-  display:block;
-  color:#b9c9bd;
-  margin-top:3px;
-  font-size:10px;
-}
-.app-pay-button{
-  width:100%;
-  border:0;
-  border-radius:12px;
-  padding:14px;
-  background:#d9edb5;
-  color:#174c37;
-  font-weight:800;
-  margin-top:8px;
-}
-.fintech-text h2{
-  font:800 28px/1.2 Manrope,sans-serif;
-  letter-spacing:-1px;
-  color:#174c37;
-  margin:0 0 12px;
-}
-.fintech-text p{
-  color:#6c796f;
-  line-height:1.7;
-  font-size:14px;
-}
-.fintech-text ul{
-  list-style:none;
-  padding:0;
-  margin:18px 0 0;
-  display:grid;
-  gap:9px;
-  font-size:13px;
-  font-weight:700;
-  color:#236849;
-}
+
+/* ===== FINTECH SHOWCASE PHONE RESPONSIVE ===== */
 @media(max-width:700px){
   .fintech-showcase{grid-template-columns:1fr;text-align:center}
   .fintech-text ul{text-align:left;max-width:260px;margin-inline:auto}
 }
-.payment-methods{display:grid;gap:10px}
-.payment-methods-title{font-size:13px;font-weight:800;color:#174c37;margin:4px 0}
-.method-card{display:flex!important;align-items:center;gap:12px;border:1px solid #e6eae2;border-radius:13px;padding:13px;cursor:pointer;background:#fff}
-.method-card:has(input:checked){border-color:#236849;background:#f1f6e9}
-.method-card input{accent-color:#174c37}
-.method-card small{display:block;color:#6c796f;font-weight:400;margin-top:2px}
-.method-logo{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:#fff;font:800 18px Manrope,sans-serif;flex-shrink:0}
-.paystack-logo{background:#00c3f7}
-.flutterwave-logo{background:#f5a623}
-.opay-logo{background:#1dcf9f}
-.palmpay-logo{background:#6c3df4}
-.moniepoint-logo{background:#0357ee}
-.card-logo{background:#174c37}
-.provider-box{background:#f7f8f1;border:1px solid #e6eae2;border-radius:12px;padding:15px}
-.provider-box strong{color:#174c37}
-.provider-box p{margin:6px 0 0;color:#6c796f;font-size:13px;line-height:1.6}
-#cardFields{display:grid;gap:15px}
-#cardFields[hidden]{display:none}
-.fintech-dropdown-label{
-  display:grid;
-  gap:7px;
-  font-size:13px;
-  font-weight:800;
-  color:#174c37;
-}
-#fintechDropdown{
-  width:100%;
-  padding:14px;
-  border:1px solid #cfe3bd;
-  border-radius:12px;
-  background:#f1f6e9;
-  color:#174c37;
-  font:700 15px "DM Sans",sans-serif;
-  outline-color:#236849;
-  cursor:pointer;
-}
-#walletFields{display:grid;gap:15px;background:#f1f6e9;border:1px solid #cfe3bd;border-radius:13px;padding:16px}
-#walletFields[hidden]{display:none}
-#walletFields label{display:grid;gap:7px;font-size:13px;font-weight:700;color:#526158}
-#walletFields input{padding:13px;border:1px solid #dfe6da;border-radius:8px;font:14px "DM Sans",sans-serif;background:#fff}
-#walletAmount{font-weight:800;color:#174c37;background:#e6f3d8!important}
-.wallet-note{margin:0;font-size:12px;line-height:1.6;color:#526158}
-.fintech-modal-backdrop{position:fixed;inset:0;background:#10251bd9;z-index:50;display:grid;place-items:center;padding:18px}
-.fintech-modal-backdrop[hidden]{display:none}
-.fintech-modal{width:min(460px,100%);background:#fff;border-radius:20px;padding:26px;position:relative;box-shadow:0 24px 60px #0004;display:grid;gap:18px}
-.fintech-close{position:absolute;right:16px;top:12px;border:0;background:#f1f6e9;width:36px;height:36px;border-radius:50%;font-size:22px;cursor:pointer}
-.fintech-modal-head{display:flex;gap:14px;align-items:center;padding-right:42px}
-.fintech-modal-head h2{font:800 23px Manrope,sans-serif;color:#174c37;margin:0}
-.fintech-modal-head p{margin:5px 0 0;color:#6c796f;font-size:13px;line-height:1.6}
-#walletFields,#cardFields,#gatewayFields{display:grid;gap:15px}
-#walletFields[hidden],#cardFields[hidden],#gatewayFields[hidden]{display:none}
-.fintech-modal label{display:grid;gap:7px;font-size:13px;font-weight:700;color:#526158}
-.fintech-modal input{padding:13px;border:1px solid #dfe6da;border-radius:9px;font:14px "DM Sans",sans-serif}
-#walletAmount,#cardAmount,#gatewayAmount{font-weight:800;color:#174c37;background:#e6f3d8}
-.selected-fintech{background:#f1f6e9;border:1px solid #cfe3bd;color:#174c37;border-radius:10px;padding:12px;font-size:13px;font-weight:700;margin:0}
-.redirect-screen{
-  position:fixed;inset:0;background:#10251b;z-index:80;
-  display:grid;place-items:center;padding:20px;
-}
-.redirect-screen[hidden]{display:none}
-.redirect-card{
-  width:min(420px,100%);background:#fff;border-radius:22px;
-  padding:34px 26px;text-align:center;display:grid;gap:14px;
-  justify-items:center;box-shadow:0 24px 60px #0005;
-}
-.redirect-logo{width:64px;height:64px;border-radius:18px;font-size:28px}
-.redirect-card h2{
-  font:800 26px Manrope,sans-serif;color:#174c37;margin:0;
-}
-.redirect-card p{color:#6c796f;line-height:1.7;margin:0;font-size:14px}
-.redirect-card strong{font:800 24px Manrope,sans-serif;color:#174c37}
-.redirect-card small{color:#6c796f}
-.redirect-spinner{
-  width:42px;height:42px;border-radius:50%;
-  border:5px solid #d9edb5;border-top-color:#174c37;
-  animation:spin .8s linear infinite;
-}
-@keyframes spin{to{transform:rotate(360deg)}}
-.success-card{text-align:center}
-.success-card .order-box{text-align:left}
-.success-icon{
-  width:72px;height:72px;border-radius:50%;
-  background:#174c37;color:#fff;display:grid;place-items:center;
-  font-size:36px;font-weight:800;margin:0 auto 20px;
-}
-.success-card .btn{margin-top:12px}
-.tracking-card .btn{margin-top:12px}
-.delivery-code-box{
-  background:#174c37;color:#fff;border-radius:16px;
-  padding:20px;text-align:center;margin:20px 0;
-}
-.delivery-code-box span{font-size:12px;color:#d9edb5;font-weight:700}
-.delivery-code-box strong{
-  display:block;font:800 38px Manrope,sans-serif;
-  letter-spacing:8px;margin:8px 0;
-}
-.delivery-code-box p{margin:0;color:#e6f3d8;font-size:13px;line-height:1.6}
-.tracking-timeline{display:grid;gap:0;margin:24px 0}
-.tracking-step{
-  display:flex;gap:14px;position:relative;padding:0 0 26px;
-  color:#8a968d;
-}
-.tracking-step::before{
-  content:"";position:absolute;left:17px;top:38px;bottom:0;
-  width:2px;background:#dfe6da;
-}
-.tracking-step:last-child{padding-bottom:0}
-.tracking-step:last-child::before{display:none}
-.tracking-dot{
-  width:36px;height:36px;border-radius:50%;flex:0 0 36px;
-  display:grid;place-items:center;background:#eef2ea;
-  font-weight:800;z-index:1;
-}
-.tracking-step strong{display:block;color:#526158;font-size:15px}
-.tracking-step small{display:block;margin-top:4px;line-height:1.5}
-.tracking-step.active{color:#174c37}
-.tracking-step.active .tracking-dot{background:#d9edb5;color:#174c37}
-.tracking-step.active strong{color:#174c37}
-.tracking-step.done{color:#236849}
-.tracking-step.done .tracking-dot{background:#174c37;color:#fff}
-.tracking-step.done::before{background:#174c37}
-.tracking-status{
-  background:#f1f6e9;border:1px solid #cfe3bd;color:#174c37;
-  border-radius:10px;padding:13px;font-weight:800;font-size:14px;
-}
-.confirm-delivery-box{
-  display:grid;gap:12px;background:#f7f8f1;
-  border:1px solid #e6eae2;border-radius:14px;
-  padding:16px;margin-top:14px;
-}
-.confirm-delivery-box label{
-  display:grid;gap:7px;font-size:13px;font-weight:700;color:#526158;
-}
-.confirm-delivery-box input{
-  padding:13px;border:1px solid #dfe6da;border-radius:9px;
-  font:16px "DM Sans",sans-serif;text-align:center;letter-spacing:4px;
-}
-/* Tracking page fix */
-.tracking-card .btn{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  width:100%;
-  box-sizing:border-box;
-  text-align:center;
-  text-decoration:none;
-  margin-top:12px;
-}
 
-.tracking-card .btn-outline{
-  background:#fff;
-  border:1px solid #cfe3bd;
-  color:#174c37;
-  padding:14px 18px;
-  border-radius:10px;
-  font-weight:800;
-  cursor:pointer;
-}
-
-.confirm-delivery-box[hidden]{
-  display:none !important;
-}
-
-.tracking-card .payment-note{
-  margin-top:16px;
-  clear:both;
-}
-.auth-tabs{margin-bottom:10px}
-.auth-switch{text-align:center;font-size:13px;color:#6c796f;margin:2px 0}
-.auth-switch button{
-  border:0;background:transparent;color:#174c37;
-  font-weight:800;cursor:pointer;padding:0;
-}
-.kajiah-form label[hidden]{display:none}
-.message-icon-btn{
-  position:relative;width:44px;height:44px;border:1px solid #dfe6da;
-  border-radius:12px;display:grid;place-items:center;background:#fff;
-  font-size:21px;text-decoration:none;flex-shrink:0;
-}
-.message-badge{
-  position:absolute;top:-7px;right:-7px;min-width:20px;height:20px;
-  padding:0 5px;border-radius:20px;background:#d92d20;color:#fff;
-  display:grid;place-items:center;font-size:11px;font-weight:800;
-  border:2px solid #fff;
-}
-.message-badge[hidden]{display:none}
-/* Mobile header fit */
+/* ===== PHONE RESPONSIVE: header, hero, products, payment ===== */
 @media(max-width:650px){
-  .topbar{
-    display:grid;
-    grid-template-columns:1fr auto;
-    align-items:center;
-    gap:10px;
-    padding:12px 4%;
-  }
-
-  .brand{
-    font-size:18px;
-  }
-
-  .brand-mark{
-    width:29px;
-    height:29px;
-    font-size:16px;
-  }
-
-  .topbar nav{
-    grid-column:1 / -1;
-    order:3;
-    width:100%;
-    justify-content:space-between;
-    gap:10px;
-    font-size:12px;
-  }
-
-  .header-actions{
-    display:flex;
-    align-items:center;
-    gap:7px;
-  }
-
-  .message-icon-btn{
-    width:36px;
-    height:36px;
-    border-radius:10px;
-    font-size:17px;
-    flex-shrink:0;
-  }
-
-  .message-badge{
-    top:-6px;
-    right:-6px;
-    min-width:17px;
-    height:17px;
-    font-size:10px;
-  }
-
-  .header-actions .btn{
-    padding:9px 10px;
-    font-size:12px;
-    border-radius:8px;
-    white-space:nowrap;
-  }
+  .topbar{height:auto;min-height:70px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;padding:12px 4%}
+  .brand{font-size:18px}.brand-mark{width:29px;height:29px;font-size:16px}
+  .topbar nav{grid-column:1/-1;order:3;width:100%;justify-content:space-between;gap:10px;font-size:12px}
+  .header-actions{gap:7px}
+  .message-icon-btn{width:36px;height:36px;border-radius:10px;font-size:17px}
+  .message-badge{top:-6px;right:-6px;min-width:17px;height:17px;font-size:10px}
+  .header-actions .btn{padding:9px 10px;font-size:12px;border-radius:8px;white-space:nowrap}
+  .hero{display:block;padding:55px 7% 35px}
+  .hero-art{margin:20px auto 0;transform:scale(.8);transform-origin:top center;height:290px;width:340px;max-width:100%}
+  .search-panel{grid-template-columns:1fr;margin-top:-5px}
+  .section{padding-top:55px;padding-bottom:55px}
+  .section-heading{display:block}.market-tag{display:inline-block;margin-top:10px}
+  .product-grid{gap:10px}.product-image{height:120px}.product-image span{font-size:55px}
+  .product-info{padding:11px}.product-title{display:block}.verified{display:inline-block;margin-top:5px}
+  .product-title h3{font-size:12px}.price-row{align-items:flex-start;gap:5px;flex-direction:column}
+  .steps{grid-template-columns:1fr;gap:20px}
+  .commission-section{padding:55px 7%;display:block}.commission-card{margin-top:25px;width:100%}
+  .safety-section{margin:0 5% 50px;padding:22px 17px;gap:13px}.safety-section h2{font-size:21px}
+  footer{padding:30px 6%;gap:12px}footer p{width:100%;order:2}
+  .payment-page{padding:35px 5%}.payment-card{padding:24px 18px}
+  .form-row,.card-row{grid-template-columns:1fr}
 }
 
+/* ===== PHONE HERO BUTTONS: Explore full, Sign up + I’m a farmer side by side ===== */
+@media(max-width:600px){
+  .hero-actions{display:grid;grid-template-columns:1fr 1fr}
+  .hero-actions .btn-primary:first-child{grid-column:1/-1;text-align:center}
+  .hero-actions .btn-signup,.hero-actions .btn-outline{text-align:center;justify-content:center}
+}
+
+/* ===== VERY SMALL PHONE HEADER ===== */
 @media(max-width:390px){
-  .header-actions .btn{
-    padding:8px 8px;
-    font-size:11px;
-  }
+  .header-actions .btn{padding:8px;font-size:11px}
+  .message-icon-btn{width:34px;height:34px;font-size:16px}
+}/* Sign up button: exact Explore products color */
+#signupBtn{
+  background:#174c37 !important;
+  color:#fff !important;
+  border:1px solid #174c37 !important;
+  opacity:1 !important;
+  filter:none !important;
+}
 
-  .message-icon-btn{
-    width:34px;
-    height:34px;
-    font-size:16px;
-  }
+#signupBtn:hover{
+  background:#174c37 !important;
+  filter:none !important;
 }
-/* Sell and login forms */
-.kajiah-form{display:grid;gap:15px;margin-top:24px}
-.kajiah-form label{display:grid;gap:7px;font-size:13px;font-weight:700;color:#526158;text-align:left}
-.kajiah-form input,.kajiah-form select,.kajiah-form textarea{
-  width:100%;padding:13px;border:1px solid #dfe6da;border-radius:9px;
-  font:14px "DM Sans",sans-serif;background:#fff;
-}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.photo-preview{width:100%;height:230px;object-fit:cover;border-radius:14px}
-.login-card{text-align:center;max-width:520px}
-.login-logo{width:58px;height:58px;border-radius:17px;font-size:28px;margin:0 auto 18px}
-.login-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:#f1f6e9;padding:6px;border-radius:12px;margin-top:22px}
-.login-tab{border:0;background:transparent;padding:12px;border-radius:9px;font-weight:800;color:#526158;cursor:pointer}
-.login-tab.active{background:#174c37;color:#fff}
-@media(max-width:650px){.form-row{grid-template-columns:1fr}}
